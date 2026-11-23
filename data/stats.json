@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-19T16:37:03.311422+00:00",
-  "updated_label": "Nov 19, 2026",
-  "total_studies": 577,
-  "total_trials": 211,
+  "generated_at": "2026-11-23T19:17:10.440163+00:00",
+  "updated_label": "Nov 23, 2026",
+  "total_studies": 578,
+  "total_trials": 208,
   "total_topics": 9,
-  "active_trials": 66,
+  "active_trials": 54,
   "topics": {
     "sauna-heat-therapy": {
       "studies": 86,
-      "trials": 53,
+      "trials": 49,
       "designs": {
         "e": 52,
         "b": 22,
@@ -50,11 +50,11 @@
       }
     },
     "photobiomodulation": {
-      "studies": 117,
-      "trials": 59,
+      "studies": 118,
+      "trials": 53,
       "designs": {
+        "b": 39,
         "e": 46,
-        "b": 38,
         "c": 7,
         "a": 20,
         "d": 6
@@ -73,12 +73,12 @@
     },
     "massage-therapy": {
       "studies": 96,
-      "trials": 33,
+      "trials": 38,
       "designs": {
-        "e": 23,
+        "e": 22,
+        "a": 23,
         "b": 42,
         "d": 6,
-        "a": 22,
         "c": 3
       }
     },

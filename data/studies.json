@@ -1,5 +1,62 @@
 [
   {
+    "pmid": "43055965",
+    "title": "Impact of photobiomodulation combined with leukocyte- and platelet-rich fibrin on healing, pain, and quality of life after third molar surgery: a randomized split-mouth clinical trial.",
+    "authors": [
+      "Evaldo Henrique Pessoa da Costa",
+      "Hyanne Nadine Brito Guimarães",
+      "Lídia Noemy de Almeida",
+      "Caio Mateus da Silva Pereira",
+      "Guilherme Carlos Beiruth Freire",
+      "Patricia Froes Meyer",
+      "Adriano Rocha Germano",
+      "José Sandro Pereira da Silva"
+    ],
+    "journal": "Lasers in medical science",
+    "year": "2026",
+    "doi": "10.1007/s10103-026-05072-3",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Molar, Third",
+      "Platelet-Rich Fibrin",
+      "Low-Level Light Therapy",
+      "Female",
+      "Quality of Life",
+      "Wound Healing",
+      "Adult",
+      "Postoperative Pain",
+      "Male",
+      "Leukocytes",
+      "Young Adult",
+      "Tooth Extraction",
+      "Pain Measurement",
+      "Adolescent"
+    ],
+    "keywords": [
+      "L-PRF",
+      "Oral surgery",
+      "Photobiomodulation",
+      "Third molar",
+      "Wound healing"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43055965/"
+  },
+  {
     "pmid": "43053672",
     "title": "Sauna bathing as a health intervention: a qualitative study of personal experiences.",
     "authors": [
@@ -1644,6 +1701,56 @@
     "classifier_confidence": 1.0,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42897331/"
+  },
+  {
+    "pmid": "42896714",
+    "title": "Short-term efficacy of massage and related treatments for ankylosing spondylitis: A systematic review and meta analysis.",
+    "authors": [
+      "Shengyang Yao",
+      "Siqi Lu",
+      "Yangming Xu",
+      "Junjie Zheng",
+      "Bowen Zhu",
+      "Qingguang Zhu",
+      "Min Fang",
+      "Yanbin Cheng"
+    ],
+    "journal": "Complementary therapies in medicine",
+    "year": "2026",
+    "doi": "10.1016/j.ctim.2026.103455",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Spondylitis, Ankylosing",
+      "Massage",
+      "Randomized Controlled Trials as Topic",
+      "Treatment Outcome"
+    ],
+    "keywords": [
+      "Ankylosing Spondylitis",
+      "Complementary therapies",
+      "Manual Therapy",
+      "Massage",
+      "Meta-Analysis",
+      "Systematic Review"
+    ],
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "design_class": "a",
+    "design_label": "Systematic review / meta-analysis",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42896714/"
   },
   {
     "pmid": "42891801",
@@ -19374,54 +19481,6 @@
     "classifier_confidence": 1.0,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38905700/"
-  },
-  {
-    "pmid": "38877722",
-    "title": "Effect of aromatic massage on brain waves and physiological indices of older adults.",
-    "authors": [
-      "Mitue Sato",
-      "Yuu Koshu",
-      "Masahiro Sugimoto"
-    ],
-    "journal": "Psychogeriatrics : the official journal of the Japanese Psychogeriatric Society",
-    "year": "2024",
-    "doi": "10.1111/psyg.13153",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Massage",
-      "Aged",
-      "Female",
-      "Male",
-      "Aromatherapy",
-      "Pilot Projects",
-      "Middle Aged",
-      "Brain Waves",
-      "Electroencephalography",
-      "Adult",
-      "Heart Rate"
-    ],
-    "keywords": [
-      "aroma",
-      "brain wave",
-      "immunoglobulin",
-      "massage",
-      "nursing research"
-    ],
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38877722/"
   },
   {
     "pmid": "38843272",

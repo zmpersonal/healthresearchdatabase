@@ -1,5 +1,37 @@
 [
   {
+    "nct_id": "NCT05931497",
+    "title": "Sauna for Long Covid",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 21,
+    "conditions": [
+      "Long COVID"
+    ],
+    "interventions": [
+      {
+        "name": "whole body hyperthermia",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Depression Clinical and Research Program, Boston, Massachusetts, United States"
+    ],
+    "start_date": "2024-10-09",
+    "completion_date": "2026-12-01",
+    "last_update": "2026-11-18",
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05931497"
+  },
+  {
     "nct_id": "NCT07949955",
     "title": "Hot Water Immersion on Fluid Overload in People With End-stage Kidney Disease",
     "status": "NOT_YET_RECRUITING",
@@ -28,78 +60,6 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07949955"
-  },
-  {
-    "nct_id": "NCT07923019",
-    "title": "BRIGHT-LIGHT: Studying Red Light Therapy for Severe Short-Sightedness or Short-Sightedness That Worsens Despite Standard Treatment",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 40,
-    "conditions": [
-      "Myopia",
-      "Myopia Progressing",
-      "Myopia Progression",
-      "Light"
-    ],
-    "interventions": [
-      {
-        "name": "Repeated low-level red-light (RLRL) therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Continued existing myopia treatment strategy",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Singapore Eye Research Institute, Singapore, Singapore",
-      "Singapore National Eye Centre, Singapore, Singapore"
-    ],
-    "start_date": "2026-12-01",
-    "completion_date": "2031-12-31",
-    "last_update": "2026-11-17",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07923019"
-  },
-  {
-    "nct_id": "NCT07884071",
-    "title": "AYUrvedic Foot Massage for Symtoms of Taxane-induced Peripheral nEuroPathy",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 20,
-    "conditions": [
-      "Chemotherapy-induced Peripheral Neuropathy (CIPN)"
-    ],
-    "interventions": [
-      {
-        "name": "Manual manipulation of the feet.",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "European Institute of Oncology, Milan, Italy"
-    ],
-    "start_date": "2026-11-13",
-    "completion_date": "2031-01",
-    "last_update": "2026-11-17",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07884071"
   },
   {
     "nct_id": "NCT07201935",
@@ -176,42 +136,73 @@
     "url": "https://clinicaltrials.gov/study/NCT07940595"
   },
   {
-    "nct_id": "NCT07939048",
-    "title": "Effect of Palm and LI4 (Hegu) Acupressure on Labor Pain, Labor Duration and Satisfaction",
-    "status": "NOT_YET_RECRUITING",
+    "nct_id": "NCT07425080",
+    "title": "HELIOS Advanced: Human Embryo Illumination to Enhance Development",
+    "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 105,
+    "enrollment": 270,
     "conditions": [
-      "Labor Pain",
-      "Acupressure",
-      "Hand Point",
-      "LI4 Acupoint",
-      "Birth Satisfaction"
+      "IVF Outcomes"
     ],
     "interventions": [
       {
-        "name": "Palm Pressure with Wooden Comb",
-        "type": "DEVICE"
-      },
-      {
-        "name": "LI4 Acupressure with Electronic Acupuncture Pen and Meridian Massage Device",
-        "type": "DEVICE"
+        "name": "Photobiomodulation",
+        "type": "OTHER"
       }
     ],
-    "locations": [],
-    "start_date": "2026-11-13",
-    "completion_date": "2027-03-30",
-    "last_update": "2026-11-09",
+    "locations": [
+      "Columbia University Fertility Center, New York, New York, United States"
+    ],
+    "start_date": "2026-03-24",
+    "completion_date": "2028-06-01",
+    "last_update": "2026-11-05",
     "topics": [
-      "massage-therapy"
+      "photobiomodulation"
     ],
     "topic_names": [
-      "Massage Therapy"
+      "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07939048"
+    "url": "https://clinicaltrials.gov/study/NCT07425080"
+  },
+  {
+    "nct_id": "NCT05351242",
+    "title": "THERMotherapy Against Persistent Bacterial LUNG Infections",
+    "status": "RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 150,
+    "conditions": [
+      "Lung Diseases, Obstructive",
+      "Bronchiectasis",
+      "Asthma",
+      "Copd",
+      "Chronic Obstructive Pulmonary Disease",
+      "Chronic Lung Infections"
+    ],
+    "interventions": [
+      {
+        "name": "Thermotherapy/sauna bath",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Herlev and Gentofte University hospital, Hellerup, Capital Region, Denmark"
+    ],
+    "start_date": "2026-10-14",
+    "completion_date": "2032-10-31",
+    "last_update": "2026-11-04",
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05351242"
   },
   {
     "nct_id": "NCT07926763",
@@ -261,174 +252,108 @@
     "url": "https://clinicaltrials.gov/study/NCT07926763"
   },
   {
-    "nct_id": "NCT05675930",
-    "title": "A Study of Photobiomodulation (PBM) Therapy in People With Oral Graft-Versus-Host Disease (GVHD) After Stem Cell Transplant",
-    "status": "RECRUITING",
+    "nct_id": "NCT07917845",
+    "title": "Evaluation of Massage Therapy for Cancer Related Fatigue in Breast Cancer Survivors",
+    "status": "NOT_YET_RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "PHASE2"
+      "NA"
     ],
-    "enrollment": 44,
+    "enrollment": 34,
     "conditions": [
-      "Graft-Versus-Host Disease",
-      "GVHD",
-      "Undefined"
+      "Breast Cancer",
+      "Fatigue in Cancer Survivors"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation Therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Placebo sham device",
-        "type": "OTHER"
+        "name": "Massage therapy",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "National Institute of Health (Data Collection AND Specimen Analysis), Bethesda, Maryland, United States",
-      "Memorial Sloan Kettering at Basking Ridge (Consent only), Basking Ridge, New Jersey, United States",
-      "Memorial Sloan Kettering Monmouth (Consent only), Middletown, New Jersey, United States",
-      "Memorial Sloan Kettering Cancer Center @ Bergen (Consent only), Montvale, New Jersey, United States",
-      "Memorial Sloan Kettering Cancer Center @ Commack (Consent only), Commack, New York, United States",
-      "Memorial Sloan Kettering Westchester (Consent only), Harrison, New York, United States",
-      "Memorial Sloan Kettering Cancer Center (All Protocol Activities), New York, New York, United States",
-      "Memorial Sloan Kettering Cancer Center @ Nassau (Consent only), Uniondale, New York, United States"
+      "Atrium Health Levine Cancer, Charlotte, North Carolina, United States"
     ],
-    "start_date": "2022-12-22",
-    "completion_date": "2026-12-22",
+    "start_date": "2026-12",
+    "completion_date": "2028-12",
     "last_update": "2026-10-30",
     "topics": [
-      "photobiomodulation"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Photobiomodulation / Red Light"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT05675930"
+    "url": "https://clinicaltrials.gov/study/NCT07917845"
   },
   {
-    "nct_id": "NCT07045129",
-    "title": "Thermal Therapies in the Treatment of Muscle Injuries",
+    "nct_id": "NCT07468344",
+    "title": "Evaluation of the Effects of Sauna Therapy on Congestion and Loop Diuretic Use in Patients With Heart Failure With Reduced or Moderately Reduced Ejection Fraction",
     "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 135,
+    "enrollment": 46,
     "conditions": [
-      "Hamstring Injuries",
-      "Hamstring Muscle Repair",
-      "Hamstring Muscles",
-      "Hamstring Rupture",
-      "Muscle Tear"
+      "Heart Failure"
     ],
     "interventions": [
       {
-        "name": "Cold water immersion",
-        "type": "OTHER"
-      },
-      {
-        "name": "Hot water immersion",
-        "type": "OTHER"
-      },
-      {
-        "name": "Physiotherapy only",
-        "type": "OTHER"
+        "name": "Sauna",
+        "type": "DEVICE"
       }
     ],
     "locations": [
-      "Aspetar Orthopaedic and Sports Medicine Hospital, Doha, Qatar"
+      "Centre Hospitalier Régional Universitaire de Nancy, Nancy, France"
     ],
-    "start_date": "2025-09-01",
-    "completion_date": "2028-09",
+    "start_date": "2026-06-23",
+    "completion_date": "2027-09-23",
     "last_update": "2026-10-27",
     "topics": [
-      "cold-water-immersion",
       "sauna-heat-therapy"
     ],
     "topic_names": [
-      "Cold-Water Immersion",
       "Sauna & Heat Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07045129"
+    "url": "https://clinicaltrials.gov/study/NCT07468344"
   },
   {
-    "nct_id": "NCT07602296",
-    "title": "Evaluating How Red-light Therapy Applied to the Head Affects Symptoms, Daily Life, and Brain Activity in People With Dementia With Lewy Bodies",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 40,
+    "nct_id": "NCT07899866",
+    "title": "Determinants of Radiation Dermatitis in Head and Neck Cancer Patients Receiving Preventive Photobiomodulation",
+    "status": "NOT_YET_RECRUITING",
+    "study_type": "OBSERVATIONAL",
+    "phases": [],
+    "enrollment": 150,
     "conditions": [
-      "Photobiomodulation",
-      "Dementia With Lewy Bodies"
+      "Head and Neck Neoplasms",
+      "Radiodermatitis"
     ],
     "interventions": [
       {
-        "name": "LUCIOLE CAP",
+        "name": "Preventive photobiomodulation",
         "type": "DEVICE"
       },
       {
-        "name": "LUCIOLE CAP (sham version)",
-        "type": "DEVICE"
+        "name": "External beam radiotherapy",
+        "type": "RADIATION"
+      },
+      {
+        "name": "Functional, quality-of-life and photographic assessments",
+        "type": "OTHER"
       }
     ],
     "locations": [
-      "Hôpitaux Universitaires de Strasbourg, Strasbourg, France"
+      "Hôpital Forcilles - Fondation Cognacq-Jay, Férolles-Attilly, Seine-et-Marne, France"
     ],
-    "start_date": "2026-09-16",
-    "completion_date": "2029-05",
-    "last_update": "2026-10-23",
+    "start_date": "2026-11-02",
+    "completion_date": "2028-11",
+    "last_update": "2026-10-20",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07602296"
-  },
-  {
-    "nct_id": "NCT06913309",
-    "title": "Clinical Efficacy, Safety, and Applicability of Home-based Bright Light Therapy in Outpatient Adolescents With Major Depressive Disorder",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 168,
-    "conditions": [
-      "Depressive Disorder, Major"
-    ],
-    "interventions": [
-      {
-        "name": "Bright light therapy（High light intensity）",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Bright light therapy（Low light intensity）",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Dim red light placebo-controlled intervention",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Beijing Huilongguan Hospital, Beijing, Beijing Municipality, China",
-      "Peking University Sixth Hospital, Beijing, Beijing Municipality, China",
-      "Yan'an Third People's Hospital, Yanan, Shanxi, China"
-    ],
-    "start_date": "2025-04-17",
-    "completion_date": "2026-11-30",
-    "last_update": "2026-10-11",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06913309"
+    "url": "https://clinicaltrials.gov/study/NCT07899866"
   },
   {
     "nct_id": "NCT07224607",
@@ -461,47 +386,6 @@
       "Photobiomodulation / Red Light"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07224607"
-  },
-  {
-    "nct_id": "NCT07875517",
-    "title": "Efficacy and Safety of Piclosept in the Complex Treatment of Neonatal Dacryocystitis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE4"
-    ],
-    "enrollment": 90,
-    "conditions": [
-      "Neonatal Dacryocystitis",
-      "Congenital Nasolacrimal Duct Obstruction"
-    ],
-    "interventions": [
-      {
-        "name": "Picloxidine",
-        "type": "DRUG"
-      },
-      {
-        "name": "Levofloxacin",
-        "type": "DRUG"
-      },
-      {
-        "name": "Standardized lacrimal sac massage",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "Kazakh Eye Research Institute, Almaty, Kazakhstan"
-    ],
-    "start_date": "2026-08-25",
-    "completion_date": "2026-11-20",
-    "last_update": "2026-10-08",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07875517"
   },
   {
     "nct_id": "NCT05977894",
@@ -577,6 +461,42 @@
     "url": "https://clinicaltrials.gov/study/NCT07865325"
   },
   {
+    "nct_id": "NCT07863960",
+    "title": "Efficacy and Safety of Photobiomodulation for Postoperative Pain After Cesarean Section",
+    "status": "RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 210,
+    "conditions": [
+      "Postoperative Pain After Cesarean Section"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation Therapy (MitoQUAD® Belt System)",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Sham Photobiomodulation Device",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Hospital Escuela, Tegucigalpa, Francisco Morazán Department, Honduras"
+    ],
+    "start_date": "2026-10-01",
+    "completion_date": "2027-02-01",
+    "last_update": "2026-10-01",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07863960"
+  },
+  {
     "nct_id": "NCT07847424",
     "title": "Heat Therapy During Reduced Physical Activity",
     "status": "RECRUITING",
@@ -613,115 +533,6 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07847424"
-  },
-  {
-    "nct_id": "NCT07475858",
-    "title": "Photobiomodulation, Heart Rate Variability, and Acute Stress",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 40,
-    "conditions": [
-      "Stress"
-    ],
-    "interventions": [
-      {
-        "name": "Vielight Vagus",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham Vielight Vagus",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [],
-    "start_date": "2026-11-01",
-    "completion_date": "2027-08-31",
-    "last_update": "2026-09-22",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07475858"
-  },
-  {
-    "nct_id": "NCT07789821",
-    "title": "Nd:YAG Laser Photobiomodulation for Neurosensory Recovery Following Bimaxillary Orthognathic Surgery",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 36,
-    "conditions": [
-      "Infraorbital Nerve Injury",
-      "Inferior Alveolar Nerve Injury",
-      "Neurosensory Disturbance Following Orthognathic Surgery",
-      "Photobiomodulation"
-    ],
-    "interventions": [
-      {
-        "name": "Nd:YAG laser photobiomodulation",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham laser",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [],
-    "start_date": "2026-09-01",
-    "completion_date": "2028-12-31",
-    "last_update": "2026-09-21",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07789821"
-  },
-  {
-    "nct_id": "NCT07826130",
-    "title": "Nano Silver Fluoride and Photobiomodulation Therapy for Hypersensitivity and Pain in MIH-Affected Molars",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 45,
-    "conditions": [
-      "Molar-Incisor Hypomineralization (MIH)"
-    ],
-    "interventions": [
-      {
-        "name": "Nano Silver Fluoride",
-        "type": "OTHER"
-      },
-      {
-        "name": "Photobiomodulation Therapy",
-        "type": "OTHER"
-      },
-      {
-        "name": "Pre-appointment analgesics",
-        "type": "DRUG"
-      }
-    ],
-    "locations": [],
-    "start_date": "2027-05-01",
-    "completion_date": "2028-12-01",
-    "last_update": "2026-09-13",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07826130"
   },
   {
     "nct_id": "NCT07810699",
@@ -790,72 +601,50 @@
     "url": "https://clinicaltrials.gov/study/NCT07803497"
   },
   {
-    "nct_id": "NCT07796048",
-    "title": "Regular Sauna Use to Lower Blood Pressure in Primary Aldosteronism",
-    "status": "NOT_YET_RECRUITING",
+    "nct_id": "NCT07272031",
+    "title": "Office Massage Effects on HRV and Stress",
+    "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 10,
+    "enrollment": 140,
     "conditions": [
-      "Primary Aldosteronism",
-      "Hypertension"
+      "Occupational Health",
+      "Autonomic Nervous System (ANS) Functioning and Mood State",
+      "Stress"
     ],
     "interventions": [
       {
-        "name": "sauna session",
-        "type": "BEHAVIORAL"
-      }
-    ],
-    "locations": [],
-    "start_date": "2026-09-30",
-    "completion_date": "2028-09-30",
-    "last_update": "2026-08-27",
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07796048"
-  },
-  {
-    "nct_id": "NCT07783139",
-    "title": "Massage, Sleep , and Pain",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 120,
-    "conditions": [
-      "Chronic Musculoskeletal Pain",
-      "Sleep Disturbances"
-    ],
-    "interventions": [
-      {
-        "name": "Semi-Standardized Integrative Therapeutic Massage",
-        "type": "BEHAVIORAL"
+        "name": "Head Massage Intervention",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Usual Care",
+        "name": "Cervical Area Massage Intervention",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Hand Massage Intervention",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Quiet Rest Control",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Walter Reed national Military Medical Center, Bethesda, Maryland, United States"
+      "The Red Cross Medical College of Rīga Stradiņš University, Riga, Latvia, Latvia"
     ],
-    "start_date": "2026-10-01",
-    "completion_date": "2028-09",
-    "last_update": "2026-08-20",
+    "start_date": "2026-01-05",
+    "completion_date": "2026-09-30",
+    "last_update": "2026-08-12",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07783139"
+    "url": "https://clinicaltrials.gov/study/NCT07272031"
   },
   {
     "nct_id": "NCT05725655",
@@ -923,40 +712,38 @@
     "url": "https://clinicaltrials.gov/study/NCT07223099"
   },
   {
-    "nct_id": "NCT06984796",
-    "title": "Photobiomodulation on Pain Perception During the Insertion of the T 380 Copper Intrauterine Device (IUD)",
-    "status": "ENROLLING_BY_INVITATION",
+    "nct_id": "NCT07707284",
+    "title": "Frequency-Dependent Effects of Transcranial Photobiomodulation on Cortical Excitability",
+    "status": "NOT_YET_RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "NA"
+      "PHASE1"
     ],
-    "enrollment": 72,
+    "enrollment": 20,
     "conditions": [
-      "Pain"
+      "Healthy Volunteers (HV)",
+      "Transcranial Photobiomodulation",
+      "Cortical Excitability"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Simulation of Photobiomodulation",
-        "type": "OTHER"
+        "name": "Transcranial Photobiomodulation",
+        "type": "COMBINATION_PRODUCT"
       }
     ],
     "locations": [
-      "Nove de Julho University (UNINOVE), São Paulo, Brazil"
+      "Hospital de Clínicas de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil"
     ],
-    "start_date": "2026-03-30",
-    "completion_date": "2027-10-30",
-    "last_update": "2026-07-28",
+    "start_date": "2027-05",
+    "completion_date": "2028-07",
+    "last_update": "2026-07-27",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06984796"
+    "url": "https://clinicaltrials.gov/study/NCT07707284"
   },
   {
     "nct_id": "NCT07710417",
@@ -1041,6 +828,42 @@
     "url": "https://clinicaltrials.gov/study/NCT07694999"
   },
   {
+    "nct_id": "NCT06633198",
+    "title": "Heat, Microvascular Function and Aging",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "EARLY_PHASE1"
+    ],
+    "enrollment": 20,
+    "conditions": [
+      "Aging"
+    ],
+    "interventions": [
+      {
+        "name": "Passive Heating",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "L-NAME",
+        "type": "DRUG"
+      }
+    ],
+    "locations": [
+      "Medical College of Wisconsin, Milwaukee, Wisconsin, United States"
+    ],
+    "start_date": "2025-05-01",
+    "completion_date": "2028-12-31",
+    "last_update": "2026-07-08",
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06633198"
+  },
+  {
     "nct_id": "NCT07082998",
     "title": "Comparing the Efficacy of Heated Yoga and Sauna as a Treatment for Depression",
     "status": "RECRUITING",
@@ -1086,220 +909,71 @@
     "url": "https://clinicaltrials.gov/study/NCT07082998"
   },
   {
-    "nct_id": "NCT07233148",
-    "title": "Healing ALS Registry Observational Study (HAROS)",
-    "status": "RECRUITING",
-    "study_type": "OBSERVATIONAL",
-    "phases": [],
-    "enrollment": 1000,
-    "conditions": [
-      "Amyotrophic Lateral Sclerosis (ALS)",
-      "Motor Neuron Disease (MND)",
-      "Primary Lateral Sclerosis (PLS)"
-    ],
-    "interventions": [
-      {
-        "name": "Education about treatment options",
-        "type": "OTHER"
-      },
-      {
-        "name": "Dietary Supplements: Vitamins, Minerals, Herbs, etc.",
-        "type": "DIETARY_SUPPLEMENT"
-      },
-      {
-        "name": "Meditation, Prayer, Talk Therapy, Affirmations, Journaling, etc.",
-        "type": "BEHAVIORAL"
-      },
-      {
-        "name": "Diet, various diets will be observed",
-        "type": "OTHER"
-      },
-      {
-        "name": "Exercise, physical therapy, occupational therapy, speech therapy, sauna, EMS, massage and other therapies",
-        "type": "OTHER"
-      },
-      {
-        "name": "ALS medications and other medications",
-        "type": "DRUG"
-      },
-      {
-        "name": "Physical and emotional support",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Virtual, Park City, Utah, United States"
-    ],
-    "start_date": "2026-01-26",
-    "completion_date": "2036-03-31",
-    "last_update": "2026-06-19",
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07233148"
-  },
-  {
-    "nct_id": "NCT06203938",
-    "title": "Autism Research Project With Non-Invasive Near-Infrared Light Stimulation",
+    "nct_id": "NCT07425652",
+    "title": "Physiotherapy Methods for Fibromyalgia",
     "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 280,
+    "enrollment": 66,
     "conditions": [
-      "Autism Spectrum Disorder"
+      "Fibromyalgia"
     ],
     "interventions": [
       {
-        "name": "Transcranial infrared light stimulation",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Seay Psychology Building, Room 3.304, Austin, Texas, United States"
-    ],
-    "start_date": "2025-01-13",
-    "completion_date": "2027-12",
-    "last_update": "2026-06-17",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06203938"
-  },
-  {
-    "nct_id": "NCT07232472",
-    "title": "Wearable-Based Study of Depression and Sleep in Older Adults",
-    "status": "ENROLLING_BY_INVITATION",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 162,
-    "conditions": [
-      "Elderly Depression",
-      "Sleep Disturbance"
-    ],
-    "interventions": [
-      {
-        "name": "Photobiomodulation",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham (No Treatment)",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "China Medical University Beigang Hospital, London, Alabama, United Kingdom"
-    ],
-    "start_date": "2026-04-23",
-    "completion_date": "2029-12-31",
-    "last_update": "2026-06-16",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07232472"
-  },
-  {
-    "nct_id": "NCT06297265",
-    "title": "Manual Lymphatic Drainage Breast Massage in Breast Cancer Patients After Breast Conserving Surgery",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 50,
-    "conditions": [
-      "Anatomic Stage 0 Breast Cancer AJCC v8",
-      "Anatomic Stage IA Breast Cancer AJCC v8",
-      "Localized Breast Carcinoma"
-    ],
-    "interventions": [
-      {
-        "name": "Lymphedema Management",
+        "name": "Connective tissue massage",
         "type": "OTHER"
       },
       {
-        "name": "Questionnaire Administration",
+        "name": "Transcutaneous auricular vagus nerve stimulation",
         "type": "OTHER"
-      },
-      {
-        "name": "Adjuvant breast radiation therapy",
-        "type": "RADIATION"
       }
     ],
     "locations": [
-      "USC / Norris Comprehensive Cancer Center, Los Angeles, California, United States"
+      "Gazi Mustafa Kemal Occupational and Environmental Diseases Hospital, Ankara, Turkey (Türkiye)"
     ],
-    "start_date": "2024-05-24",
-    "completion_date": "2027-12-31",
-    "last_update": "2026-06-03",
+    "start_date": "2026-03-01",
+    "completion_date": "2028-01",
+    "last_update": "2026-06-13",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06297265"
+    "url": "https://clinicaltrials.gov/study/NCT07425652"
   },
   {
-    "nct_id": "NCT07615478",
-    "title": "Effect of Hot Spring Therapy on Central Fatigue Elimination During Altitude Training",
-    "status": "RECRUITING",
+    "nct_id": "NCT07605234",
+    "title": "Phase II Single Arm Open Label Study Evaluating the Feasibility and Safety of Photobiomodulation as an Adjunct to Standard Supportive Care for Chemotherapy Induced Oral Mucositis in Pediatric Patients With Hematolymphoid Malignancies",
+    "status": "NOT_YET_RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 27,
+    "enrollment": 46,
     "conditions": [
-      "Central Fatigue",
-      "Altitude Training",
-      "Cognitive Impairment",
-      "Hydrotherapy",
-      "Balneotherapy",
-      "Sports Performance"
+      "Oral Mucositis Due to Chemotherapy",
+      "Hematolymphoid Malignancies"
     ],
     "interventions": [
       {
-        "name": "Natural recovery",
-        "type": "BEHAVIORAL"
-      },
-      {
-        "name": "Hot water immersion",
-        "type": "BEHAVIORAL"
-      },
-      {
-        "name": "Hot spring balneotherapy",
-        "type": "BEHAVIORAL"
+        "name": "Photobiomodulation Therapy",
+        "type": "DEVICE"
       }
     ],
-    "locations": [
-      "Macao Polytechnic University, Macao, Macao, China"
-    ],
-    "start_date": "2026-05-25",
-    "completion_date": "2026-06-25",
-    "last_update": "2026-05-22",
+    "locations": [],
+    "start_date": "2026-06-01",
+    "completion_date": "2027-04-23",
+    "last_update": "2026-05-18",
     "topics": [
-      "sauna-heat-therapy"
+      "photobiomodulation"
     ],
     "topic_names": [
-      "Sauna & Heat Therapy"
+      "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07615478"
+    "url": "https://clinicaltrials.gov/study/NCT07605234"
   },
   {
     "nct_id": "NCT07559344",
@@ -1498,48 +1172,14 @@
     "completion_date": "2026-06-10",
     "last_update": "2026-03-30",
     "topics": [
-      "exercise-recovery"
+      "exercise-recovery",
+      "photobiomodulation"
     ],
     "topic_names": [
-      "Exercise Recovery"
+      "Exercise Recovery",
+      "Photobiomodulation / Red Light"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07511790"
-  },
-  {
-    "nct_id": "NCT07508371",
-    "title": "Menthol Massage for Post-Bypass Pain & Anxiety",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 120,
-    "conditions": [
-      "Bypass, Cardiopulmonary"
-    ],
-    "interventions": [
-      {
-        "name": "Menthol Massage",
-        "type": "OTHER"
-      },
-      {
-        "name": "Massage",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Dr. Siyami Ersek Chest Heart and Vascular Surgery Training and Research Hospital, Istanbul, Turkey (Türkiye)"
-    ],
-    "start_date": "2026-09-25",
-    "completion_date": "2027-01-30",
-    "last_update": "2026-03-30",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07508371"
   },
   {
     "nct_id": "NCT06708754",
@@ -1578,6 +1218,40 @@
       "Photobiomodulation / Red Light"
     ],
     "url": "https://clinicaltrials.gov/study/NCT06708754"
+  },
+  {
+    "nct_id": "NCT07183267",
+    "title": "Using Red Light Therapy to Ease Skin Side Effects and Mouth Side Effects, in Children and Young People Aged 0 to 16 Years Old, Receiving Radiotherapy",
+    "status": "NOT_YET_RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 248,
+    "conditions": [
+      "Radio Dermatitis",
+      "Mucositis Oral",
+      "Oesophagitis"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "The Christie NHS Foundation Trust, Manchester, Cheshire, United Kingdom"
+    ],
+    "start_date": "2026-06-01",
+    "completion_date": "2028-10-01",
+    "last_update": "2026-03-17",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07183267"
   },
   {
     "nct_id": "NCT06565221",
@@ -1685,41 +1359,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07158047"
   },
   {
-    "nct_id": "NCT07449169",
-    "title": "Diode Laser Plus CPP-ACPF vs CPP-ACPF Alone for Dentin Hypersensitivity",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 70,
-    "conditions": [
-      "Dentin Hypersensitivity",
-      "Tooth Hypersensitivity"
-    ],
-    "interventions": [
-      {
-        "name": "Diode laser photobiomodulation combined with CPP-ACPF varnish",
-        "type": "DEVICE"
-      },
-      {
-        "name": "CPP-ACPF varnish",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [],
-    "start_date": "2026-04-01",
-    "completion_date": "2027-10-01",
-    "last_update": "2026-02-27",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07449169"
-  },
-  {
     "nct_id": "NCT07433036",
     "title": "The Effectiveness of Emergency Room Protocols for Treating Hyperthermia",
     "status": "RECRUITING",
@@ -1768,6 +1407,42 @@
     "url": "https://clinicaltrials.gov/study/NCT07433036"
   },
   {
+    "nct_id": "NCT07209683",
+    "title": "The Effect of Near-infrared Light Therapy on Brain Function and Cognition in Young and Older Adults",
+    "status": "RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 30,
+    "conditions": [
+      "Cognition",
+      "Neurovascular Coupling Mechanism and Cognitive Function",
+      "Neurovascular Control",
+      "Brain Aging",
+      "Brain Activity"
+    ],
+    "interventions": [
+      {
+        "name": "transcranial photobiomodulation",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "University of Oklahoma Health Campus, Oklahoma City, Oklahoma, United States"
+    ],
+    "start_date": "2025-10-01",
+    "completion_date": "2026-12-31",
+    "last_update": "2026-02-04",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07209683"
+  },
+  {
     "nct_id": "NCT07145489",
     "title": "Infrared Photobiomodulation in Humans With Epilepsy",
     "status": "RECRUITING",
@@ -1800,83 +1475,41 @@
     "url": "https://clinicaltrials.gov/study/NCT07145489"
   },
   {
-    "nct_id": "NCT07387978",
-    "title": "A Study to Describe the Effect of Photobiomodulation (Low Level Laser Therapy) in Reducing the Severity and Incidence of Oral Mucositis (Oral Ulceration) in Oral Cancer Patients Undergoing Radiation Treatment",
-    "status": "RECRUITING",
+    "nct_id": "NCT07382492",
+    "title": "Clinical Effect of Swedish Massage Versus Adjuvant Yoga on Blood Glucose Level in Children With Type 1 Diabetes Mellitus",
+    "status": "ACTIVE_NOT_RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 30,
+    "enrollment": 50,
     "conditions": [
-      "Oral Mucositis"
+      "Type 1 Diabetes",
+      "Type 1 Diabetes Mellitus"
     ],
     "interventions": [
       {
-        "name": "photobiomodulation",
-        "type": "DEVICE"
+        "name": "Swedish massage in addition to routine nursing care of the unit for diabetes.",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "yoga exercises in addition to routine nursing care of the unit for diabetes.",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "Peter MacCallum Cancer Centre, Melbourne, Victoria, Australia"
+      "Outpatient Clinics of Universities and Private Medical Centers in Cairo, Cairo, Cairo Governorate, Egypt"
     ],
-    "start_date": "2025-11-26",
-    "completion_date": "2028-11",
+    "start_date": "2026-01-08",
+    "completion_date": "2026-02",
     "last_update": "2026-01-27",
     "topics": [
-      "photobiomodulation"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Photobiomodulation / Red Light"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07387978"
-  },
-  {
-    "nct_id": "NCT06371300",
-    "title": "Photobiomodulation With REd vs BluE Light (REBEL)",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 36,
-    "conditions": [
-      "Dry Eye Syndromes",
-      "Meibomian Gland Dysfunction",
-      "Blepharitis"
-    ],
-    "interventions": [
-      {
-        "name": "Red LLLT",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Blue LLLT",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham Red LLLT",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham Blue LLLT",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "University of Auckland, Auckland, New Zealand",
-      "Aston Dry Eye Clinic, Birmingham, West Midlands, United Kingdom"
-    ],
-    "start_date": "2024-05-01",
-    "completion_date": "2026-12-30",
-    "last_update": "2026-01-19",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06371300"
+    "url": "https://clinicaltrials.gov/study/NCT07382492"
   },
   {
     "nct_id": "NCT04368689",
@@ -1911,47 +1544,79 @@
     "url": "https://clinicaltrials.gov/study/NCT04368689"
   },
   {
-    "nct_id": "NCT07330180",
-    "title": "Multicenter RCT: LED Red Light Dose-Response in Myopia Progression Control",
-    "status": "NOT_YET_RECRUITING",
+    "nct_id": "NCT07290413",
+    "title": "Photobiomodulation for the Prevention of Oral Mucositis",
+    "status": "ACTIVE_NOT_RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "NA"
+      "PHASE2"
     ],
-    "enrollment": 364,
+    "enrollment": 78,
     "conditions": [
-      "Myopia",
-      "Myopia, Progressive"
+      "Oral Mucositis"
     ],
     "interventions": [
       {
-        "name": "Yingtong Vision Rehabilitation Instrument",
+        "name": "Photobiomodulation - INTRAORAL",
         "type": "DEVICE"
       },
       {
-        "name": "Hoya DIMS multi-point myopia defocus lens",
+        "name": "Photobiomodulation - EXTRAORAL",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Photobiomodulation - INTRAORAL and EXTRAORAL",
         "type": "DEVICE"
       }
     ],
     "locations": [
-      "The First Affiliated Hospital of Chongqing Medical University, Chongqing, Chongqing Municipality, China",
-      "The Second People's Hospital of Foshan City, Foshan, Guangdong, China",
-      "The First Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan, China",
-      "Tongji Hospital Affiliated to Tongji Medical College of Huazhong University of Science and Technology, Wuhan, Hubei, China",
-      "The Fourth People's Hospital of Shenyang City, Shenyang, Liaoning, China",
-      "The First Affiliated Hospital of Guangxi Medical University, Guilin, Nanning, China",
-      "The First Affiliated Hospital of Xi'an Jiaotong University, Xi’an, Shanxi, China"
+      "Dana-Farber Cancer Institute, Boston, Massachusetts, United States"
     ],
-    "start_date": "2026-01-01",
-    "completion_date": "2027-04-30",
-    "last_update": "2025-12-29",
+    "start_date": "2025-12-01",
+    "completion_date": "2027-05",
+    "last_update": "2025-12-17",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07330180"
+    "url": "https://clinicaltrials.gov/study/NCT07290413"
+  },
+  {
+    "nct_id": "NCT05335434",
+    "title": "Intraoral Photobiomodulation Therapy to Prevent Oral Mucositis in Patients Undergoing Hematopoietic Cell Transplantation",
+    "status": "RECRUITING",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 20,
+    "conditions": [
+      "Myeloablative Allogeneic Hematopoietic Cell Transplantation",
+      "Intraoral Photobiomodulation Therapy",
+      "Oral Mucositis",
+      "Mucosal Ulcer"
+    ],
+    "interventions": [
+      {
+        "name": "THOR LX2.3 with LED Lollipop",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Brigham and Women's Hospital, Boston, Massachusetts, United States"
+    ],
+    "start_date": "2022-06-10",
+    "completion_date": "2026-07-19",
+    "last_update": "2025-12-08",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05335434"
   },
   {
     "nct_id": "NCT07266636",
@@ -2027,36 +1692,40 @@
     "url": "https://clinicaltrials.gov/study/NCT07224646"
   },
   {
-    "nct_id": "NCT05931497",
-    "title": "Sauna for Long Covid",
+    "nct_id": "NCT07237087",
+    "title": "Masseter Muscle Stiffness After Heat Application and Percussion Therapy",
     "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 21,
+    "enrollment": 40,
     "conditions": [
-      "Long COVID"
+      "Healthy Participants"
     ],
     "interventions": [
       {
-        "name": "whole body hyperthermia",
+        "name": "massage gun",
+        "type": "DEVICE"
+      },
+      {
+        "name": "heat treatment",
         "type": "DEVICE"
       }
     ],
     "locations": [
-      "Depression Clinical and Research Program, Boston, Massachusetts, United States"
+      "Zentrum für Zahnmedizin, Zurich, Canton of Zurich, Switzerland"
     ],
-    "start_date": "2026-08-01",
-    "completion_date": "2026-12-01",
-    "last_update": "2025-11-11",
+    "start_date": "2025-11-15",
+    "completion_date": "2026-03-31",
+    "last_update": "2025-11-14",
     "topics": [
-      "sauna-heat-therapy"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Sauna & Heat Therapy"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT05931497"
+    "url": "https://clinicaltrials.gov/study/NCT07237087"
   },
   {
     "nct_id": "NCT06332963",
@@ -2101,77 +1770,36 @@
     "url": "https://clinicaltrials.gov/study/NCT06332963"
   },
   {
-    "nct_id": "NCT07155356",
-    "title": "Effect of Red and Blue Light Irradiation on Postoperative Wound Healing in Perianal Absces",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 222,
-    "conditions": [
-      "Perianal Abscess"
-    ],
-    "interventions": [
-      {
-        "name": "Red light exposure",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Red-blue light exposure",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Affiliated Hospital of Putian University, Putian, China"
-    ],
-    "start_date": "2025-09-15",
-    "completion_date": "2026-09-30",
-    "last_update": "2025-09-01",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07155356"
-  },
-  {
-    "nct_id": "NCT06685601",
-    "title": "An Intervention Study on Transcranial Photobiomodulation in Children With Attention Deficit Hyperactivity Disorder",
+    "nct_id": "NCT07099690",
+    "title": "Perineal Massage During Labor for the Prevention of Perineal Trauma",
     "status": "RECRUITING",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 60,
+    "enrollment": 466,
     "conditions": [
-      "ADHD - Attention Deficit Disorder With Hyperactivity"
+      "Obstetric; Injury Pelvic Floor"
     ],
     "interventions": [
       {
-        "name": "tPBM（active）",
-        "type": "DEVICE"
-      },
-      {
-        "name": "tPBM（sham）",
-        "type": "DEVICE"
+        "name": "Perineal massage",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "Qilu Hospital of Shandong University, Jinan, Shandong, China",
-      "Qilu Hospital of Shandong University, Jinan, Shandong, China"
+      "Hospital de Clínicas de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil"
     ],
-    "start_date": "2024-12-16",
-    "completion_date": "2027-05",
-    "last_update": "2025-07-20",
+    "start_date": "2024-04-02",
+    "completion_date": "2026-12-15",
+    "last_update": "2025-08-19",
     "topics": [
-      "photobiomodulation"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Photobiomodulation / Red Light"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06685601"
+    "url": "https://clinicaltrials.gov/study/NCT07099690"
   },
   {
     "nct_id": "NCT06239818",
@@ -2208,44 +1836,6 @@
       "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT06239818"
-  },
-  {
-    "nct_id": "NCT06812026",
-    "title": "Effects of Melatonin and Massage After Third Molar Surgery",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "study_type": "OBSERVATIONAL",
-    "phases": [],
-    "enrollment": 60,
-    "conditions": [
-      "Melatonin"
-    ],
-    "interventions": [
-      {
-        "name": "no melatonin and massage",
-        "type": "OTHER"
-      },
-      {
-        "name": "receive melatonin",
-        "type": "DIETARY_SUPPLEMENT"
-      },
-      {
-        "name": "receiving lymphatic drainage",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Bezmialem Vakıf Universty, Istanbul, Fatih, Turkey (Türkiye)"
-    ],
-    "start_date": "2025-01-01",
-    "completion_date": "2026-05-10",
-    "last_update": "2025-06-23",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06812026"
   },
   {
     "nct_id": "NCT06920966",
@@ -2294,40 +1884,6 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT06920966"
-  },
-  {
-    "nct_id": "NCT06700278",
-    "title": "Auricular Acupressure and Limb Massage for Neuropathic Pain in Spinal Cord Injury",
-    "status": "NOT_YET_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 90,
-    "conditions": [
-      "Spinal Cord Injury"
-    ],
-    "interventions": [
-      {
-        "name": "auricular acupressure",
-        "type": "BEHAVIORAL"
-      },
-      {
-        "name": "body acupoint massage",
-        "type": "BEHAVIORAL"
-      }
-    ],
-    "locations": [],
-    "start_date": "2025-04-01",
-    "completion_date": "2026-12-31",
-    "last_update": "2025-02-24",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06700278"
   },
   {
     "nct_id": "NCT06804564",
@@ -2412,83 +1968,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06769373"
   },
   {
-    "nct_id": "NCT06681519",
-    "title": "The Effectiveness of Acupressure on the Physiological and Psychological Improvement of Patients Undergoing Local Anesthesia",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 120,
-    "conditions": [
-      "Assessing the Effect of Acupoint Massage on Pain and Anxiety in Patients Undergoing Surgery Under Local Anesthesia"
-    ],
-    "interventions": [
-      {
-        "name": "Experimental Group 1 - Acupoint Pressure Experimental Group 2 - Pressure Ball Control Group - Conventional Treatment",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "Yu Jui Feng, Taipei, Taiwan, Taiwan",
-      "YuJui Feng, Taipei, Taiwan, Taiwan"
-    ],
-    "start_date": "2024-09-01",
-    "completion_date": "2025-06-01",
-    "last_update": "2024-11-07",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06681519"
-  },
-  {
-    "nct_id": "NCT06678698",
-    "title": "Acute Effect of Photobiomodulation in Individuals with Hypertension",
-    "status": "RECRUITING",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 48,
-    "conditions": [
-      "Hypertension"
-    ],
-    "interventions": [
-      {
-        "name": "Panel Effective Photobiomodulation Therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham Panel Photobiomodulation Therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Modified ILIB Sham Photobiomodulation Therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Modified ILIB Photobiomodulation Therapy",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Federal University of São Carlos, São Carlos, São Paulo, Brazil"
-    ],
-    "start_date": "2024-05-01",
-    "completion_date": "2025-01-30",
-    "last_update": "2024-11-06",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06678698"
-  },
-  {
     "nct_id": "NCT06672614",
     "title": "Postexercise Hot-Water Immersion on Exercise Performance in Hypoxia",
     "status": "NOT_YET_RECRUITING",
@@ -2526,37 +2005,43 @@
     "url": "https://clinicaltrials.gov/study/NCT06672614"
   },
   {
-    "nct_id": "NCT05344300",
-    "title": "Temperature Recording in Lungs of Volunteers With and Without Pulmonary Diseases",
-    "status": "TERMINATED",
-    "study_type": "OBSERVATIONAL",
-    "phases": [],
-    "enrollment": 10,
+    "nct_id": "NCT07293702",
+    "title": "IASTM Effects on Pain, Functionality, and Proprioception in Subacromial Impingement",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 38,
     "conditions": [
-      "Temperature Change, Body",
-      "Bronchiectasis",
-      "Heat Exposure",
-      "Heat"
+      "Subacromial Impingement Syndrome",
+      "Massage",
+      "Instrument-Assisted Soft Tissue Mobilization",
+      "Soft Tissue Injuries"
     ],
     "interventions": [
       {
-        "name": "Temperature-measurement in lungs under sauna bath",
+        "name": "Conventional exercise group",
+        "type": "OTHER"
+      },
+      {
+        "name": "IASTM group",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Department of Medicine, Section of Respiratory Medicine, Herlev and Gentofte Hospital, Gentofte Municipality, Copenhagen, Denmark"
+      "Istanbul Medipol University, Istanbul, Turkey (Türkiye)"
     ],
-    "start_date": "2022-09-01",
-    "completion_date": "2025-09-01",
-    "last_update": "2026-11-10",
+    "start_date": "2026-01-25",
+    "completion_date": "2026-11-05",
+    "last_update": "2026-11-05",
     "topics": [
-      "sauna-heat-therapy"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Sauna & Heat Therapy"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT05344300"
+    "url": "https://clinicaltrials.gov/study/NCT07293702"
   },
   {
     "nct_id": "NCT07886736",
@@ -2652,41 +2137,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06667479"
   },
   {
-    "nct_id": "NCT05550948",
-    "title": "Use of Transcranial Photobiomodulation to Improve Cognition and Self-Reported Outcomes in Survivors of Childhood Cancer",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 44,
-    "conditions": [
-      "ALL",
-      "Hodgkin Lymphoma",
-      "Cancer",
-      "Survivorship"
-    ],
-    "interventions": [
-      {
-        "name": "Transcranial photobiomodulation (tPBM) - Mobile System",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "St. Jude Children's Research Hospital, Memphis, Tennessee, United States"
-    ],
-    "start_date": "2023-01-05",
-    "completion_date": "2026-07-09",
-    "last_update": "2026-10-01",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05550948"
-  },
-  {
     "nct_id": "NCT06667193",
     "title": "Cold Water Exposure's Effects on Physical and Mental Health",
     "status": "COMPLETED",
@@ -2723,47 +2173,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06667193"
   },
   {
-    "nct_id": "NCT07208955",
-    "title": "The Effects of Early Postoperative Heat Application and Abdominal Massage on Gastrointestinal Function",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 75,
-    "conditions": [
-      "Gastrointestinal Function",
-      "Mental Well-being"
-    ],
-    "interventions": [
-      {
-        "name": "heat application",
-        "type": "PROCEDURE"
-      },
-      {
-        "name": "abdominal massage",
-        "type": "PROCEDURE"
-      },
-      {
-        "name": "control group",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Cukurova University, Adana, Adana, Turkey (Türkiye)"
-    ],
-    "start_date": "2025-10-01",
-    "completion_date": "2026-06-01",
-    "last_update": "2026-09-07",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07208955"
-  },
-  {
     "nct_id": "NCT07790016",
     "title": "Photobiomodulation on NMES-Induced Muscle Fatigue and Damage",
     "status": "COMPLETED",
@@ -2796,50 +2205,12 @@
     "completion_date": "2023-12-01",
     "last_update": "2026-08-26",
     "topics": [
-      "exercise-recovery",
-      "photobiomodulation"
+      "exercise-recovery"
     ],
     "topic_names": [
-      "Exercise Recovery",
-      "Photobiomodulation / Red Light"
+      "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07790016"
-  },
-  {
-    "nct_id": "NCT07771933",
-    "title": "Comparison of Two Photobiomodulation Systems for Facial Nerve Dysfunction Following TMJ Surgery",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 24,
-    "conditions": [
-      "Postoperative Facial Nerve Dysfunction"
-    ],
-    "interventions": [
-      {
-        "name": "GRR Laser Photobiomodulation System",
-        "type": "DEVICE"
-      },
-      {
-        "name": "SiroLaser Advance Plus",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Ankara University Faculty of Dentistry, Ankara, Ankara, Turkey (Türkiye)"
-    ],
-    "start_date": "2022-05-12",
-    "completion_date": "2026-06-22",
-    "last_update": "2026-08-17",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT07771933"
   },
   {
     "nct_id": "NCT07608913",
@@ -2886,6 +2257,46 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT07608913"
+  },
+  {
+    "nct_id": "NCT06416527",
+    "title": "Pompage and Photobiomodulation on Pain, Range of Motion, and Quality of Life in Patients With Neck Pain",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 30,
+    "conditions": [
+      "Cervicalgia"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation (Experimental)",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Pompage Technique (manual therapy)",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Photobiomodulation (Placebo)",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "UNINOVE, São Paulo, São Paulo, Brazil"
+    ],
+    "start_date": "2024-12-01",
+    "completion_date": "2025-12-20",
+    "last_update": "2026-07-28",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06416527"
   },
   {
     "nct_id": "NCT07728422",
@@ -2967,11 +2378,9 @@
     "completion_date": "2025-11-03",
     "last_update": "2026-07-12",
     "topics": [
-      "cold-water-immersion",
       "exercise-recovery"
     ],
     "topic_names": [
-      "Cold-Water Immersion",
       "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT06698237"
@@ -3096,45 +2505,45 @@
     "url": "https://clinicaltrials.gov/study/NCT06348225"
   },
   {
-    "nct_id": "NCT06380179",
-    "title": "Photomedicine Project 14: PBMT for Performance Enhancement in SOF",
+    "nct_id": "NCT06621628",
+    "title": "Photobiomodulation in Children With Localized Scleroderma",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 29,
+    "enrollment": 21,
     "conditions": [
-      "Photobiomodulation Therapy",
-      "Photomedicine",
-      "Low-Level Laser Therapy",
-      "Performance Enhancement",
-      "Quadriceps",
-      "Special Operations Readiness"
+      "Localized Scleroderma"
     ],
     "interventions": [
       {
-        "name": "THOR3 training + Photobiomodulation Therapy (PBMT)",
+        "name": "Study Group A",
+        "type": "OTHER"
+      },
+      {
+        "name": "Study GrouB",
         "type": "DEVICE"
       },
       {
-        "name": "THOR3 training + sham PBMT",
-        "type": "DEVICE"
+        "name": "Study Group C",
+        "type": "OTHER"
       }
     ],
     "locations": [
-      "Joint Base Lewis-McChord, Joint Base Lewis McChord, Washington, United States"
+      "Khadra Mohamed Ali, Ismailia, Egypt",
+      "Mohamed Abdel Moenem Abo El Ros, Ismailia, Egypt"
     ],
-    "start_date": "2025-01-23",
-    "completion_date": "2026-03-02",
-    "last_update": "2026-05-18",
+    "start_date": "2025-04-10",
+    "completion_date": "2025-11-05",
+    "last_update": "2026-04-16",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06380179"
+    "url": "https://clinicaltrials.gov/study/NCT06621628"
   },
   {
     "nct_id": "NCT05627141",
@@ -3171,36 +2580,72 @@
     "url": "https://clinicaltrials.gov/study/NCT05627141"
   },
   {
-    "nct_id": "NCT06529263",
-    "title": "The Effect of Newborn Massage on Comfort Level and Vital Signs",
+    "nct_id": "NCT02278627",
+    "title": "Impact of a Technique of Massage During the First Week of Hospitalization on the Recycling of the Mobility of the Knee Further to the Installation of Knee Replacement",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 30,
+    "enrollment": 44,
     "conditions": [
-      "Newborn"
+      "Orthopedic Surgery"
     ],
     "interventions": [
       {
-        "name": "newborn massage",
+        "name": "manual lymphatic drainage",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Medipol University, Istanbul, Beykoz, Turkey (Türkiye)"
+      "University Hospital, Limoges, Limoges, France"
     ],
-    "start_date": "2023-01-03",
-    "completion_date": "2024-09-15",
-    "last_update": "2026-04-02",
+    "start_date": "2014-09",
+    "completion_date": "2017-12",
+    "last_update": "2026-03-24",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06529263"
+    "url": "https://clinicaltrials.gov/study/NCT02278627"
+  },
+  {
+    "nct_id": "NCT05677932",
+    "title": "Bright Light Therapy for Post-COVID-19 Fatigue",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 12,
+    "conditions": [
+      "Post COVID-19 Condition"
+    ],
+    "interventions": [
+      {
+        "name": "Bright light therapy",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Dim red light therapy",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "The Chinese University of Hong Kong, Hong Kong, Hong Kong"
+    ],
+    "start_date": "2023-02-15",
+    "completion_date": "2024-04-30",
+    "last_update": "2026-03-19",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05677932"
   },
   {
     "nct_id": "NCT06319001",
@@ -3240,79 +2685,272 @@
     "url": "https://clinicaltrials.gov/study/NCT06319001"
   },
   {
-    "nct_id": "NCT07324213",
-    "title": "Healing of Mandibular Third Molar Extraction Sockets Using Platelet Concentrates and Photobiomodulation",
+    "nct_id": "NCT06426550",
+    "title": "Clinical and Microbiological Evaluation of Laser Therapy in the Treatment of Periodontal Disease in Stages III and IV",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 122,
+    "enrollment": 20,
     "conditions": [
-      "Impacted Mandibular Third Molar",
-      "Alveolar Bone Loss",
-      "Impacted Mandibular Third Molar Extraction"
+      "Periodontitis",
+      "Periodontitis, Adult"
     ],
     "interventions": [
       {
-        "name": "Mandibular Third Molar Extraction With Primary Wound Closure",
+        "name": "Antimicrobial photodynamic therapy and 0.005% methylene blue (PDT)",
         "type": "PROCEDURE"
       },
       {
-        "name": "Autologous Platelet Concentrates",
-        "type": "BIOLOGICAL"
+        "name": "Photobiomodulation with a red laser (PBM-RL)",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Photobiomodulation",
-        "type": "OTHER"
+        "name": "Saline solution",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Photobiomodulation with an infrared laser (PBM-IRL)",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "Medyczne Centrum Innowacji Wrocław Sp. z o.o., Wroclaw, Poland"
+      "Fluminense Federal University, Nova Friburgo, Rio de Janeiro, Brazil"
     ],
-    "start_date": "2020-01-02",
-    "completion_date": "2024-12-20",
-    "last_update": "2026-01-16",
+    "start_date": "2024-05-06",
+    "completion_date": "2026-02-02",
+    "last_update": "2026-02-24",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07324213"
+    "url": "https://clinicaltrials.gov/study/NCT06426550"
   },
   {
-    "nct_id": "NCT04569058",
-    "title": "Transcranial Photobiomodulation Therapy for the Treatment of Autistic Traits in Children and Adolescents With ADHD",
+    "nct_id": "NCT07403695",
+    "title": "Photobiomodulation Therapy on Nerve Repair Using Red and Infra-red Diode Lasers",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 38,
+    "enrollment": 30,
     "conditions": [
-      "Autism",
-      "Attention Deficit Hyperactivity Disorder"
+      "Nerve Injury"
     ],
     "interventions": [
       {
-        "name": "Transcranial Photobiomodulation",
+        "name": "635 wavelength",
+        "type": "DEVICE"
+      },
+      {
+        "name": "980 wavelength",
         "type": "DEVICE"
       }
     ],
     "locations": [
-      "Massachusetts General Hospital, Boston, Massachusetts, United States"
+      "Alexandria university, Alexandria, Egypt"
     ],
-    "start_date": "2021-01-14",
-    "completion_date": "2024-10-31",
-    "last_update": "2025-11-17",
+    "start_date": "2025-03-18",
+    "completion_date": "2026-01-18",
+    "last_update": "2026-02-10",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04569058"
+    "url": "https://clinicaltrials.gov/study/NCT07403695"
+  },
+  {
+    "nct_id": "NCT06562322",
+    "title": "Acute Effect of Photobiomodulation Therapy on Muscle Performance in Female Futsal Players",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 15,
+    "conditions": [
+      "Muscle Performance",
+      "Photobiomodulation Therapy"
+    ],
+    "interventions": [
+      {
+        "name": "Placebo",
+        "type": "DEVICE"
+      },
+      {
+        "name": "300 J",
+        "type": "DEVICE"
+      },
+      {
+        "name": "600 J",
+        "type": "DEVICE"
+      },
+      {
+        "name": "1260 J",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Universidade Norte do Paraná, Londrina, Paraná, Brazil"
+    ],
+    "start_date": "2024-02-15",
+    "completion_date": "2024-03-18",
+    "last_update": "2026-01-07",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06562322"
+  },
+  {
+    "nct_id": "NCT05803798",
+    "title": "Combined Treatment With Pulsed Light and Photobiomodulation Before Laser Refractive Surgery",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 62,
+    "conditions": [
+      "Dry Eye",
+      "Dry Eye After LASIK-Laser in Situ Keratomileusis"
+    ],
+    "interventions": [
+      {
+        "name": "IPL+LLLT",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "CHU Brest, Brest, France"
+    ],
+    "start_date": "2023-06-06",
+    "completion_date": "2025-04-16",
+    "last_update": "2025-12-30",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05803798"
+  },
+  {
+    "nct_id": "NCT06018610",
+    "title": "Effectiveness of Relaxation and Massage Methods in Proximal Femur Fractures",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 40,
+    "conditions": [
+      "Fracture of Femur"
+    ],
+    "interventions": [
+      {
+        "name": "Rehabilitation",
+        "type": "OTHER"
+      },
+      {
+        "name": "Control",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Fethiye State Hospital, Muğla, Fethiye, Turkey (Türkiye)",
+      "Muğla Sıtkı Koçman Training and Research Hospital, Muğla, Menteşe, Turkey (Türkiye)"
+    ],
+    "start_date": "2022-05-18",
+    "completion_date": "2025-10-01",
+    "last_update": "2025-12-07",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06018610"
+  },
+  {
+    "nct_id": "NCT04146194",
+    "title": "OTTAPE : Observatory on the Use of New Therapies (LED Photobiomodulation, Radiofrequency, Laser and Injectable Hyaluronic Acid) in the Treatment of Women's Pelvic-perineal Pathologies After Failure, Partial or Total, of First-line Medical Treatment",
+    "status": "COMPLETED",
+    "study_type": "OBSERVATIONAL",
+    "phases": [],
+    "enrollment": 173,
+    "conditions": [
+      "Pelvic-perineal Pathology"
+    ],
+    "interventions": [
+      {
+        "name": "None. This is a non-interventional observational study.",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "CHU Nimes, Nîmes, France"
+    ],
+    "start_date": "2019-12-30",
+    "completion_date": "2022-10-07",
+    "last_update": "2025-11-27",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04146194"
+  },
+  {
+    "nct_id": "NCT06788041",
+    "title": "EFFECT OF HAMMAM EXPERIENCE ON GENERAL HEALTH AND PERCEIVED WELL-BEING",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 22,
+    "conditions": [
+      "Chronic Stress",
+      "Wellness",
+      "General Health"
+    ],
+    "interventions": [
+      {
+        "name": "Hamman experience",
+        "type": "OTHER"
+      },
+      {
+        "name": "Massage",
+        "type": "OTHER"
+      },
+      {
+        "name": "Placebo Comparator",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "University of Granada, Granada, Spain"
+    ],
+    "start_date": "2024-09-01",
+    "completion_date": "2025-11-15",
+    "last_update": "2025-11-15",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06788041"
   },
   {
     "nct_id": "NCT07069764",
@@ -3351,75 +2989,40 @@
     "url": "https://clinicaltrials.gov/study/NCT07069764"
   },
   {
-    "nct_id": "NCT07181668",
-    "title": "Effect of Low-Level Light Therapy on Ocular Surface Parameters in Patients Undergoing Femto-Lasik Surgery",
+    "nct_id": "NCT06922149",
+    "title": "Functional Massage and Eccentric Exercise in Stroke Survivors (FM-EE Stroke)",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 61,
+    "enrollment": 8,
     "conditions": [
-      "Dry Eye",
-      "Meibomian Gland Dysfunction (Disorder)",
-      "Ocular Surface Disease"
+      "Stroke"
     ],
     "interventions": [
       {
-        "name": "Low-Level Light Therapy",
-        "type": "DEVICE"
+        "name": "Group A Funtional massage therapy and eccentric exercise in lower limb",
+        "type": "OTHER"
       },
       {
-        "name": "Sham (No Treatment)",
-        "type": "DEVICE"
+        "name": "Group B. Eccentric exercises training",
+        "type": "OTHER"
       }
     ],
     "locations": [
-      "University of Medicine and Pharmacy \"Grigore T. Popa\" Iași,, Iași, Romania"
+      "Universitat Internacional de Catalunya, Sant Cugat Del Vallés, Barcelona, Spain"
     ],
-    "start_date": "2024-08-10",
-    "completion_date": "2025-07-30",
-    "last_update": "2025-09-20",
+    "start_date": "2025-04-05",
+    "completion_date": "2025-07-01",
+    "last_update": "2025-09-23",
     "topics": [
-      "photobiomodulation"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Photobiomodulation / Red Light"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT07181668"
-  },
-  {
-    "nct_id": "NCT06194136",
-    "title": "Photobiomodulation on Neuropathic Pain and Sensation Post-mastectomy",
-    "status": "WITHDRAWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 0,
-    "conditions": [
-      "Neuropathic Pain",
-      "Sensation Disorders"
-    ],
-    "interventions": [
-      {
-        "name": "PBM light therapy",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "University of St Augustine, Austin, Texas, United States"
-    ],
-    "start_date": "2024-06-01",
-    "completion_date": "2024-11-01",
-    "last_update": "2025-09-02",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06194136"
+    "url": "https://clinicaltrials.gov/study/NCT06922149"
   },
   {
     "nct_id": "NCT04628910",
@@ -3456,6 +3059,39 @@
       "Floatation Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT04628910"
+  },
+  {
+    "nct_id": "NCT07114328",
+    "title": "The Effect of Hand Massage Application",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 80,
+    "conditions": [
+      "Chemotherapy Effect"
+    ],
+    "interventions": [
+      {
+        "name": "hand massage",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Mersin University, Mersin, Mersin, Turkey (Türkiye)",
+      "Mersin University, Mersin, Yenişehir, Turkey (Türkiye)"
+    ],
+    "start_date": "2023-03-15",
+    "completion_date": "2023-08-30",
+    "last_update": "2025-08-03",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT07114328"
   },
   {
     "nct_id": "NCT05622747",
@@ -3554,142 +3190,336 @@
     "url": "https://clinicaltrials.gov/study/NCT05256966"
   },
   {
-    "nct_id": "NCT06950541",
-    "title": "The Impact of Myofascial Therapy on Connective Tissue",
+    "nct_id": "NCT06988722",
+    "title": "Laser Photobiomodulation After Dental Implant Surgery: A Comparison of 650 nm and 810 nm Diode Lasers",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 295,
+    "enrollment": 60,
     "conditions": [
-      "Painful",
-      "Fascial Manipulation",
-      "Fascia",
-      "Pain",
-      "Myofascial Pain",
-      "Myofascial",
-      "Myofascial Dysfunction"
+      "Postoperative Pain",
+      "Dental Implant"
     ],
     "interventions": [
       {
-        "name": "Myofascial therapy",
-        "type": "PROCEDURE"
+        "name": "650 nm Diode Laser PBM",
+        "type": "DEVICE"
       },
       {
-        "name": "Deep Tissue Massage",
-        "type": "PROCEDURE"
+        "name": "810 nm Diode Laser PBM",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Sham Laser PBM",
+        "type": "DEVICE"
       }
     ],
     "locations": [
-      "Józef Piłsudski University of Physical Education in Warsaw, Warsaw, Poland"
+      "National Institute of Laser Enhanced Sciences (NILES), Cairo University, Giza, Giza Governorate, Egypt"
     ],
-    "start_date": "2023-07-03",
-    "completion_date": "2024-07-31",
-    "last_update": "2025-04-25",
+    "start_date": "2023-08-17",
+    "completion_date": "2024-06-29",
+    "last_update": "2025-05-21",
     "topics": [
-      "massage-therapy"
+      "photobiomodulation"
     ],
     "topic_names": [
-      "Massage Therapy"
+      "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06950541"
+    "url": "https://clinicaltrials.gov/study/NCT06988722"
   },
   {
-    "nct_id": "NCT06875349",
-    "title": "Foot Reflexology and Abdominal Massage",
+    "nct_id": "NCT06978868",
+    "title": "Effects of Sauna on Cardiac and Skeletal Muscle Function in Patients With HFpEF (SAUNA-HFpEF)",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 90,
+    "enrollment": 18,
     "conditions": [
-      "Constipation"
+      "Heart Failure With Preserved Ejection Fraction"
     ],
     "interventions": [
       {
-        "name": "foot reflexology",
-        "type": "OTHER"
-      },
-      {
-        "name": "abdominal massage",
+        "name": "Sauna Intervention in Clinically Stable Outpatients with HFpEF",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Karadeniz Technical University, Trabzon, Turkey (Türkiye)"
+      "Otto von Guericke University, Faculty of Medicine, Magdeburg, Saxony-Anhalt, Germany"
     ],
-    "start_date": "2024-01-01",
-    "completion_date": "2025-02-19",
-    "last_update": "2025-03-09",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06875349"
-  },
-  {
-    "nct_id": "NCT06874023",
-    "title": "Study to Warm Up and Cool Down Recreationally Active Males Using Different Protocols.",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 10,
-    "conditions": [
-      "Heat Acclimation and Thermotolerance"
-    ],
-    "interventions": [
-      {
-        "name": "Passive heating in hot conditions",
-        "type": "OTHER"
-      },
-      {
-        "name": "Active heating + passive heating in hot conditions",
-        "type": "OTHER"
-      },
-      {
-        "name": "Active heating in hot conditions",
-        "type": "OTHER"
-      },
-      {
-        "name": "Active heating at room temperature",
-        "type": "OTHER"
-      },
-      {
-        "name": "Cool vest",
-        "type": "OTHER"
-      },
-      {
-        "name": "Damp neck towel combined with arm cool water immersion",
-        "type": "OTHER"
-      },
-      {
-        "name": "Combination of cooling interventions",
-        "type": "OTHER"
-      },
-      {
-        "name": "Control in thermoneutral room without cooling",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Community Services Building, Tempe, Arizona, United States"
-    ],
-    "start_date": "2020-09-14",
-    "completion_date": "2020-10-23",
-    "last_update": "2025-03-07",
+    "start_date": "2023-10-19",
+    "completion_date": "2024-08-16",
+    "last_update": "2025-05-09",
     "topics": [
       "sauna-heat-therapy"
     ],
     "topic_names": [
       "Sauna & Heat Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06874023"
+    "url": "https://clinicaltrials.gov/study/NCT06978868"
+  },
+  {
+    "nct_id": "NCT05116605",
+    "title": "Examining the Differential Effects of Photobiomodulation on Sleep and Performance",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 16,
+    "conditions": [
+      "Sleep Quality"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation (PBM)",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Rockefeller Neuroscience Institute at West Virginia University, Morgantown, West Virginia, United States"
+    ],
+    "start_date": "2021-10-25",
+    "completion_date": "2023-07-20",
+    "last_update": "2025-04-22",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05116605"
+  },
+  {
+    "nct_id": "NCT06118853",
+    "title": "Impact of Yoga and Gentle Massage Practices on Symptom Management in Patients Undergoing HSCT",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 35,
+    "conditions": [
+      "Hematopoietic Stem Cell Transplantation",
+      "Bone Marrow Transplantation"
+    ],
+    "interventions": [
+      {
+        "name": "yoga or gentle massage plus standard treatment for HSCT",
+        "type": "BEHAVIORAL"
+      }
+    ],
+    "locations": [
+      "Maria Ester Azevedo Massola, São Paulo, São Paulo, Brazil"
+    ],
+    "start_date": "2023-11-21",
+    "completion_date": "2025-03-01",
+    "last_update": "2025-03-19",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06118853"
+  },
+  {
+    "nct_id": "NCT06858072",
+    "title": "Transverse Friction Massage Versus Instrumented Assisted Soft Tissue Mobilization in Quadratus Lumborum Syndrome",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 34,
+    "conditions": [
+      "Quadratus Lumborum Syndrome"
+    ],
+    "interventions": [
+      {
+        "name": "Instrument assissted soft tissue mobilization(IASTM)",
+        "type": "OTHER"
+      },
+      {
+        "name": "Transverse friction massage",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Hafiz Medical and diagnostic Center johar town Lahore, Lahore, Punjab Province, Pakistan"
+    ],
+    "start_date": "2023-05-02",
+    "completion_date": "2024-07-02",
+    "last_update": "2025-03-04",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06858072"
+  },
+  {
+    "nct_id": "NCT04716101",
+    "title": "Ultrasound Imaging Measurements of the Thoracolumbar Fascia",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 64,
+    "conditions": [
+      "Low Back Pain"
+    ],
+    "interventions": [
+      {
+        "name": "Massage therapy technique",
+        "type": "OTHER"
+      },
+      {
+        "name": "Sham massage technique",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Centre hospitalier de l'Université de Montréal, Montreal, Quebec, Canada"
+    ],
+    "start_date": "2021-02-26",
+    "completion_date": "2022-10-31",
+    "last_update": "2025-02-24",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04716101"
+  },
+  {
+    "nct_id": "NCT05446662",
+    "title": "The Effect of Complementary Care Model on Patient Outcomes",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 60,
+    "conditions": [
+      "Nursing Caries",
+      "Music Therapy",
+      "Aromatherapy",
+      "Preoperative Care",
+      "Postoperative Care",
+      "Complementary Therapies"
+    ],
+    "interventions": [
+      {
+        "name": "music therapy",
+        "type": "OTHER"
+      },
+      {
+        "name": "aromatherapy",
+        "type": "OTHER"
+      },
+      {
+        "name": "Progressive Relaxation Exercises",
+        "type": "OTHER"
+      },
+      {
+        "name": "Hand massage",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Bolu Abant Izzet Baysal Training and Research Hospital, Bolu, Turkey (Türkiye)"
+    ],
+    "start_date": "2022-10-15",
+    "completion_date": "2023-12-25",
+    "last_update": "2025-01-13",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05446662"
+  },
+  {
+    "nct_id": "NCT05152706",
+    "title": "Parkinson´s Disease, Aerobic Exercise and Photobiomodulation",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 72,
+    "conditions": [
+      "Parkinson Disease"
+    ],
+    "interventions": [
+      {
+        "name": "Aerobic training",
+        "type": "OTHER"
+      },
+      {
+        "name": "Photobiomodulation",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Department of Physical Education and Sport, University of León, León, Castille and León, Spain"
+    ],
+    "start_date": "2021-01-10",
+    "completion_date": "2024-06-30",
+    "last_update": "2024-12-03",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05152706"
+  },
+  {
+    "nct_id": "NCT05946265",
+    "title": "Evaluation of Tooth Sensitivity After Scaling and Root Planing Treated With Photobiomodulation",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 112,
+    "conditions": [
+      "Photobiomodulation",
+      "Dental Hypersensitivity"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation",
+        "type": "DEVICE"
+      },
+      {
+        "name": "simulation of Photobiomodulation",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Anna Carolina R.T. Horliana, São Paulo, São Paulo, Brazil"
+    ],
+    "start_date": "2022-11-01",
+    "completion_date": "2024-03-28",
+    "last_update": "2024-11-23",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05946265"
   },
   {
     "nct_id": "NCT06113614",
@@ -3804,42 +3634,6 @@
     "url": "https://clinicaltrials.gov/study/NCT04541901"
   },
   {
-    "nct_id": "NCT06468930",
-    "title": "Efficacy of Adjunctive Low-Level Light Therapy to Intense Pulsed Light for Meibomian Gland Dysfunction",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 58,
-    "conditions": [
-      "MGD-Meibomian Gland Dysfunction"
-    ],
-    "interventions": [
-      {
-        "name": "Low-level light therapy (LLLT)",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Intense pulsed light (IPL)",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "King Chulalongkorn memorial hospital, Bangkok, Thailand"
-    ],
-    "start_date": "2024-10-02",
-    "completion_date": "2025-05",
-    "last_update": "2024-11-03",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06468930"
-  },
-  {
     "nct_id": "NCT05891353",
     "title": "Pain Modulatory Profiles in Stretching",
     "status": "COMPLETED",
@@ -3880,119 +3674,314 @@
     "url": "https://clinicaltrials.gov/study/NCT05891353"
   },
   {
-    "nct_id": "NCT06641739",
-    "title": "Photobiomodulation and Platelets Rich in Growth Factors (PRGFs)-Assisted Flap Surgery in Treating Stage III Periodontal Defects",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 20,
-    "conditions": [
-      "Periodontal Diseases"
-    ],
-    "interventions": [
-      {
-        "name": "laser assisted SPPF",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Platelet Rich Plasma",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [],
-    "start_date": "2024-10-15",
-    "completion_date": "2025-02-05",
-    "last_update": "2024-10-11",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06641739"
-  },
-  {
-    "nct_id": "NCT05370417",
-    "title": "Photobiomodulation and Glass Ionomer Sealant as Complementary Treatment for Hypersensitivity in Molars With MIH",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "enrollment": 50,
-    "conditions": [
-      "Hypomineralization Molar Incisor"
-    ],
-    "interventions": [
-      {
-        "name": "Use of fluoride toothpaste",
-        "type": "OTHER"
-      },
-      {
-        "name": "Photobiomodulation",
-        "type": "RADIATION"
-      },
-      {
-        "name": "Simulated Laser Therapy",
-        "type": "PROCEDURE"
-      },
-      {
-        "name": "Sealant application",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "Sandra Bussadori, São Paulo, São Paulo, Brazil"
-    ],
-    "start_date": "2022-07-19",
-    "completion_date": "2024-03-12",
-    "last_update": "2024-10-01",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05370417"
-  },
-  {
-    "nct_id": "NCT06530329",
-    "title": "Short-Term Effects of Ischemic Compression Applied in Addition to Classical Massage in the Treatment of Trigger Points",
+    "nct_id": "NCT06369324",
+    "title": "Efficacy of Pain Neuroscience Education and Physiotherapy in Patients Diagnosed with Spondyloarthritis",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 22,
+    "enrollment": 48,
     "conditions": [
-      "Trigger Point Pain, Myofascial"
+      "Spondyloarthropathies",
+      "Ankylosing Spondylitis"
     ],
     "interventions": [
       {
-        "name": "Classical massage",
+        "name": "Pain education",
         "type": "OTHER"
       },
       {
-        "name": "Ischemic compression",
+        "name": "Exercise supervised by external focus",
+        "type": "OTHER"
+      },
+      {
+        "name": "Therapy by means of electrical stimulation (electro-massage)",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Halic University, Istanbul, Turkey (Türkiye)"
+      "Faculty of Medicine and Health Sciences, Badajoz, Badajoz, Spain"
     ],
-    "start_date": "2024-03-15",
-    "completion_date": "2024-06-15",
-    "last_update": "2024-07-28",
+    "start_date": "2024-02-15",
+    "completion_date": "2024-04-11",
+    "last_update": "2024-10-29",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06530329"
+    "url": "https://clinicaltrials.gov/study/NCT06369324"
+  },
+  {
+    "nct_id": "NCT06612502",
+    "title": "The Effect of Percussion Massage Therapy on the Recovery of DOMS in Physically Active Young Men Delayed Onset Muscle Soreness = DOMS",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 30,
+    "conditions": [
+      "Delayed Onset Muscle Soreness (DOMS)"
+    ],
+    "interventions": [
+      {
+        "name": "Static stretching",
+        "type": "BEHAVIORAL"
+      },
+      {
+        "name": "Fascia gun ( Short-time PMT )",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Fascia gun ( Long-time PMT )",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Shanxi Normal University, Taiyuan, Shanxi, China"
+    ],
+    "start_date": "2024-07-01",
+    "completion_date": "2024-07-21",
+    "last_update": "2024-09-21",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06612502"
+  },
+  {
+    "nct_id": "NCT06578936",
+    "title": "The Effect of Abdominal Massage and Warm Application on Excretory Activity in Patients Undergoing Total Knee Replacement With Spinal Anesthesia",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 84,
+    "conditions": [
+      "Total Knee Replacement"
+    ],
+    "interventions": [
+      {
+        "name": "abdominal massage andwarm application",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Adana city hospital, Adana, Turkey (Türkiye)",
+      "Mersin Univercity, Mersin, Turkey (Türkiye)"
+    ],
+    "start_date": "2024-08-05",
+    "completion_date": "2025-06-30",
+    "last_update": "2024-08-28",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06578936"
+  },
+  {
+    "nct_id": "NCT03972527",
+    "title": "Photobiomodulation to Demonstrate Safety and Reduce the Incidence of Oral Mucositis in Adult Head & Neck Cancer Patients",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 85,
+    "conditions": [
+      "Oral Mucositis (Ulcerative)",
+      "Oral Mucositis (Ulcerative) Due to Radiation",
+      "Oral Mucositis (Ulcerative) Due to Antineoplastic Therapy",
+      "Head and Neck Cancer"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Routine Oral Care and Analgesia",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "University of Alabama at Birmingham, Birmingham, Alabama, United States",
+      "The Oncology Institute, Long Beach, California, United States",
+      "Miami Cancer Institute, Miami, Florida, United States",
+      "St. Elizabeth Healthcare, Edgewood, Kentucky, United States",
+      "Willis-Knighton Cancer Center, Shreveport, Louisiana, United States",
+      "University of Mississippi Medical Center, Jackson, Mississippi, United States",
+      "Erie County Medical Center, Buffalo, New York, United States",
+      "NYU Langone, New York, New York, United States"
+    ],
+    "start_date": "2022-08-05",
+    "completion_date": "2024-07-18",
+    "last_update": "2024-08-19",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03972527"
+  },
+  {
+    "nct_id": "NCT06520254",
+    "title": "The Effectiveness of Massage Therapy in Patients With Shoulder Pain",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 30,
+    "conditions": [
+      "Shoulder Pain"
+    ],
+    "interventions": [
+      {
+        "name": "Massage therapy",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Wroclaw University of Health and Sport Sciences, Wroclaw, Poland"
+    ],
+    "start_date": "2019-09-01",
+    "completion_date": "2020-03-20",
+    "last_update": "2024-07-25",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06520254"
+  },
+  {
+    "nct_id": "NCT02898233",
+    "title": "Augmenting Internet-Based Cognitive Behavioral Therapy for Major Depressive Disorder With Low-Level Light Therapy",
+    "status": "TERMINATED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 20,
+    "conditions": [
+      "Depression"
+    ],
+    "interventions": [
+      {
+        "name": "Deprexis",
+        "type": "OTHER"
+      },
+      {
+        "name": "Active low-level light therapy",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Sham low-level light therapy",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "The University of Texas at Austin, Austin, Texas, United States"
+    ],
+    "start_date": "2016-02",
+    "completion_date": "2020-11-30",
+    "last_update": "2024-07-23",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02898233"
+  },
+  {
+    "nct_id": "NCT05255731",
+    "title": "Effect of Low Power Laser in the Pain After Lower Tooth Extraction",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 80,
+    "conditions": [
+      "Third Molar Extraction",
+      "Oral Pain",
+      "Tooth Extraction"
+    ],
+    "interventions": [
+      {
+        "name": "Low frequency laser activated photobiomodulation",
+        "type": "RADIATION"
+      },
+      {
+        "name": "Low frequency laser photobiomodulation inactive",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Universidad de Santiago de Compostela, Santiago de Compostela, A Coruña, Spain"
+    ],
+    "start_date": "2022-02-15",
+    "completion_date": "2023-11-30",
+    "last_update": "2024-07-18",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05255731"
+  },
+  {
+    "nct_id": "NCT06128590",
+    "title": "Photobiomodulation for Controlling Pre-Local Anesthetic Injection Pain",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 50,
+    "conditions": [
+      "Fear Needles"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Mepivacaine hydrochloride in combination with epinephrine",
+        "type": "DRUG"
+      },
+      {
+        "name": "Photobiomodulation simulation",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Anna Carolina R.T. Horliana, São Paulo, São Paulo, Brazil"
+    ],
+    "start_date": "2023-02-15",
+    "completion_date": "2024-02-20",
+    "last_update": "2024-07-17",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06128590"
   },
   {
     "nct_id": "NCT05545943",
@@ -4115,82 +4104,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06433856"
   },
   {
-    "nct_id": "NCT06414525",
-    "title": "Effect of Abdominal Massage Versus Visceral Manipulation on Constipation",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 75,
-    "conditions": [
-      "Constipation Chronic Idiopathic"
-    ],
-    "interventions": [
-      {
-        "name": "abdominal massage",
-        "type": "OTHER"
-      },
-      {
-        "name": "visceral manipulation",
-        "type": "OTHER"
-      },
-      {
-        "name": "instructions on daily, dietary , toilet , and physical activity habits",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Abo Khalefa emergency hospital, Ismailia, Egypt"
-    ],
-    "start_date": "2024-05-30",
-    "completion_date": "2024-08",
-    "last_update": "2024-05-21",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06414525"
-  },
-  {
-    "nct_id": "NCT06423495",
-    "title": "Efficacy of Photobiomodulation in the Rehabilitation of Olfactory Dysfunctions Induced by Long COVID-19",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 30,
-    "conditions": [
-      "Anosmia",
-      "Ageusia",
-      "COVID-19",
-      "Rehabilitation",
-      "Laser Therapy"
-    ],
-    "interventions": [
-      {
-        "name": "low-intensity laser treatment",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "university hospital Gafree Guinle, Rio de Janeiro, Brazil"
-    ],
-    "start_date": "2022-06-05",
-    "completion_date": "2024-12-22",
-    "last_update": "2024-05-17",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06423495"
-  },
-  {
     "nct_id": "NCT03593733",
     "title": "Comparison Between Photobiomodulation Therapy (PBMT) and a Cold-Water Immersion (CWI) in Recovery Soccer Player: Analysis of Biochemical Markers of Recovery and Muscular Oxidative Stress.",
     "status": "COMPLETED",
@@ -4222,115 +4135,45 @@
     "completion_date": "2019-05",
     "last_update": "2024-05-06",
     "topics": [
-      "cold-water-immersion",
       "exercise-recovery"
     ],
     "topic_names": [
-      "Cold-Water Immersion",
       "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT03593733"
   },
   {
-    "nct_id": "NCT06396130",
-    "title": "The Effect of Photobiomodulation Using Low-Level Diode Laser Therapy on Postoperative Pain in Symptomatic Lower Molar Teeth With Irreversible Pulpitis and Apical Periodontitis; a Randomized Controlled Clinical Trial",
+    "nct_id": "NCT06332118",
+    "title": "The Effect of Ice Massage on Pain, Ecchymosis, Hematoma and Patient Satisfaction",
     "status": "UNKNOWN",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 30,
+    "enrollment": 35,
     "conditions": [
-      "Effect of Photobiomodulation Using Diode Laser"
+      "Hemodialysis Complication"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation by low level diode laser",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Mock Laser Application",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [],
-    "start_date": "2024-06-20",
-    "completion_date": "2025-05-29",
-    "last_update": "2024-04-29",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06396130"
-  },
-  {
-    "nct_id": "NCT06338254",
-    "title": "Efficacy of Percussion Massage Therapy Applied to the Lower Extremity on Pain, Edema in Pregnant Women",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 60,
-    "conditions": [
-      "Pregnancy Complications",
-      "Edema Leg",
-      "Physiotherapy"
-    ],
-    "interventions": [
-      {
-        "name": "percussion massage therapy",
+        "name": "ice massage group",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Istanbul Medipol University, Istanbul, Turkey (Türkiye)"
+      "Ercan Bakır, Erzurum, Yakutiye, Turkey (Türkiye)",
+      "Ercan Bakır, Erzurum, Yakutiye, Turkey (Türkiye)"
     ],
-    "start_date": "2022-09-04",
-    "completion_date": "2023-06-10",
-    "last_update": "2024-03-22",
+    "start_date": "2024-04-15",
+    "completion_date": "2024-05-30",
+    "last_update": "2024-04-01",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06338254"
-  },
-  {
-    "nct_id": "NCT06311643",
-    "title": "Ameliorative Potential of Relaxing Back Massage on Puerperial Women's Hormones and Infant Weight",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE2",
-      "PHASE3"
-    ],
-    "enrollment": 45,
-    "conditions": [
-      "Does Postpartum Massage Affect Leptin, Prolactin and Growth Hormone"
-    ],
-    "interventions": [
-      {
-        "name": "Postpartum back massage in study group",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Kafrelshiekh university, Kafrelshiekh, Kafrelshiekh, Egypt"
-    ],
-    "start_date": "2023-03-02",
-    "completion_date": "2024-03-01",
-    "last_update": "2024-03-08",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06311643"
+    "url": "https://clinicaltrials.gov/study/NCT06332118"
   },
   {
     "nct_id": "NCT04415970",
@@ -4369,42 +4212,6 @@
     "url": "https://clinicaltrials.gov/study/NCT04415970"
   },
   {
-    "nct_id": "NCT04896034",
-    "title": "Efficacy of the Photobiomodulation on the Pelvi-perineal Pain in Immediate Post-partum Situation",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 480,
-    "conditions": [
-      "Pelvic Pain"
-    ],
-    "interventions": [
-      {
-        "name": "MILTA Device",
-        "type": "DEVICE"
-      },
-      {
-        "name": "\" control 1 \" fake MILTA device",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Clinique la Chataigneraie, Beaumont, France"
-    ],
-    "start_date": "2021-05-06",
-    "completion_date": "2023-05-12",
-    "last_update": "2024-02-28",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT04896034"
-  },
-  {
     "nct_id": "NCT06258096",
     "title": "LI-TASTE Study: Light for Taste",
     "status": "UNKNOWN",
@@ -4439,79 +4246,40 @@
     "url": "https://clinicaltrials.gov/study/NCT06258096"
   },
   {
-    "nct_id": "NCT06252467",
-    "title": "Photobiomodulation Therapy on Performance in Successive Cycling Tests",
-    "status": "COMPLETED",
+    "nct_id": "NCT06170099",
+    "title": "Assessment of Low Level Laser Therapy Effect on Treatment Outcomes of Bony Supported Distal Jet for Correction of Angle Class II Malocclusion (Randomized Clinical Trial)",
+    "status": "UNKNOWN",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 16,
+    "enrollment": 20,
     "conditions": [
-      "Photobiomodulation Therapy",
-      "Cyclists",
-      "Performance"
+      "This Study Focus on the Effect of Low-Level Light Therapy on the Amount of Upper Molar Distalization"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation Therapy",
-        "type": "DEVICE"
+        "name": "low level laser therapy",
+        "type": "RADIATION"
       },
       {
-        "name": "Placebo Photobiomodulation",
+        "name": "bonny supported distal jet",
         "type": "DEVICE"
       }
     ],
     "locations": [
-      "Marco Aurélio Vaz, Porto Alegre, Rio Grande do Sul, Brazil"
+      "Al Azhar dental hospital, Cairo, Nasr City, Egypt"
     ],
-    "start_date": "2014-07-14",
-    "completion_date": "2023-10-11",
-    "last_update": "2024-02-07",
+    "start_date": "2020-02-20",
+    "completion_date": "2024-03",
+    "last_update": "2023-12-06",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT06252467"
-  },
-  {
-    "nct_id": "NCT06193291",
-    "title": "Effect of Hot Water Immersion on Heart Rate Variability and Glucose",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 28,
-    "conditions": [
-      "Glucose Tolerance",
-      "HRV"
-    ],
-    "interventions": [
-      {
-        "name": "Feet heating",
-        "type": "PROCEDURE"
-      },
-      {
-        "name": "Calf heating",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "San Diego State University, San Diego, California, United States"
-    ],
-    "start_date": "2020-03-02",
-    "completion_date": "2021-03-01",
-    "last_update": "2024-01-04",
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06193291"
+    "url": "https://clinicaltrials.gov/study/NCT06170099"
   },
   {
     "nct_id": "NCT05297838",
@@ -4593,39 +4361,6 @@
     "url": "https://clinicaltrials.gov/study/NCT04642066"
   },
   {
-    "nct_id": "NCT05881772",
-    "title": "Acute Effect of Photobiomodulation on Quadriceps Muscle Strength in Patients With Chronic Kidney Failure on Hemodialysis",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 10,
-    "conditions": [
-      "Renal Insufficiency, Chronic",
-      "Renal Dialysis"
-    ],
-    "interventions": [
-      {
-        "name": "Photobiomodulation",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Santa Casa de Misericórdia de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil"
-    ],
-    "start_date": "2023-06-01",
-    "completion_date": "2023-08-01",
-    "last_update": "2023-11-09",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05881772"
-  },
-  {
     "nct_id": "NCT06125639",
     "title": "Effects of Sauna Bathing on Sleep, Mood and Stress",
     "status": "UNKNOWN",
@@ -4659,42 +4394,6 @@
       "Sleep & Passive Heating"
     ],
     "url": "https://clinicaltrials.gov/study/NCT06125639"
-  },
-  {
-    "nct_id": "NCT06004609",
-    "title": "Using Large-area Low-level Light Therapy for Treating Adhesive Capsulitis of the Shoulder",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 50,
-    "conditions": [
-      "Adhesive Capsulitis of Shoulder"
-    ],
-    "interventions": [
-      {
-        "name": "Low-level laser therapy (LLLT)",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Conventional physical therapy",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "National Taiwan University Hospital, Taipei, Taiwan"
-    ],
-    "start_date": "2023-07-21",
-    "completion_date": "2024-12-31",
-    "last_update": "2023-10-29",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT06004609"
   },
   {
     "nct_id": "NCT03620539",
@@ -4764,6 +4463,44 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT05409404"
+  },
+  {
+    "nct_id": "NCT05614843",
+    "title": "Photobiomodulation Therapy in Patients With Head and Neck Cancer Post-Radiotherapy",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 32,
+    "conditions": [
+      "Head and Neck Cancer",
+      "Head and Neck Neoplasms",
+      "Xerostomia"
+    ],
+    "interventions": [
+      {
+        "name": "Energy density photobiomodulation (7.5)",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Sham placebo",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Faculty of Health Sciences, Granada, Spain"
+    ],
+    "start_date": "2022-10-01",
+    "completion_date": "2023-07-31",
+    "last_update": "2023-10-09",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05614843"
   },
   {
     "nct_id": "NCT05799209",
@@ -4911,74 +4648,149 @@
     "url": "https://clinicaltrials.gov/study/NCT05930587"
   },
   {
-    "nct_id": "NCT05897931",
-    "title": "Effects of Two Different Applications in Fibromyalgia",
+    "nct_id": "NCT05663112",
+    "title": "Is Breast Massage Necessary to Find Sentinel Lymph Node?",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 34,
+    "enrollment": 77,
     "conditions": [
-      "Fibromyalgia"
+      "Sentinel Lymph Node",
+      "Breast Cancer"
     ],
     "interventions": [
       {
-        "name": "Connective tissue massage",
-        "type": "OTHER"
+        "name": "Sentinel lymph node biopsy",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Kinesio Tape Application",
-        "type": "OTHER"
+        "name": "Breast massage",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Blue dye injection",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "Yeditepe University, Istanbul, Turkey (Türkiye)"
+      "Celal Bayar University, Manisa, Yunusemre, Turkey (Türkiye)"
     ],
-    "start_date": "2023-06-01",
-    "completion_date": "2023-07-07",
-    "last_update": "2023-07-09",
+    "start_date": "2021-12-06",
+    "completion_date": "2023-07-06",
+    "last_update": "2023-09-22",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT05897931"
+    "url": "https://clinicaltrials.gov/study/NCT05663112"
   },
   {
-    "nct_id": "NCT04038645",
-    "title": "Evaluation of Photobiomodulation on Nasal Fractures",
-    "status": "WITHDRAWN",
+    "nct_id": "NCT06027502",
+    "title": "Cardioprotective Benefit of Passive Heat Therapy in Higher-Level Spinal Cord Injury: Safety and Proof of Concept",
+    "status": "UNKNOWN",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 0,
+    "enrollment": 18,
     "conditions": [
-      "Nasal Fracture"
+      "Spinal Cord Injuries",
+      "Cardiovascular Diseases",
+      "Health Behaviour",
+      "Physical Inactivity"
     ],
     "interventions": [
       {
-        "name": "Experimental group (laser)",
-        "type": "OTHER"
-      },
-      {
-        "name": "Control group (Placebo)",
-        "type": "OTHER"
+        "name": "Passive Heating",
+        "type": "BEHAVIORAL"
       }
     ],
-    "locations": [],
-    "start_date": "2019-12-01",
-    "completion_date": "2020-10-15",
-    "last_update": "2023-06-27",
+    "locations": [
+      "ICORD Blusson SPinal Cord Centre, Vancouver, British Columbia, Canada"
+    ],
+    "start_date": "2023-09-15",
+    "completion_date": "2023-12",
+    "last_update": "2023-08-30",
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT06027502"
+  },
+  {
+    "nct_id": "NCT05959772",
+    "title": "Transcranial Photobiomodulation as a Therapy for Patients With Parkinson's Disease: Relationship Between Pain and Brain Functional Connectivity (FBM)",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 82,
+    "conditions": [
+      "Parkinson Disease",
+      "Pain",
+      "Photobiomodulation"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation",
+        "type": "RADIATION"
+      }
+    ],
+    "locations": [
+      "Mara Evany de Oliveira Silva, São Paulo, Brazil",
+      "University of São Paulo, São Paulo, Brazil"
+    ],
+    "start_date": "2023-06-16",
+    "completion_date": "2025-06-30",
+    "last_update": "2023-07-17",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04038645"
+    "url": "https://clinicaltrials.gov/study/NCT05959772"
+  },
+  {
+    "nct_id": "NCT05891691",
+    "title": "THE EFFECTS OF THE YOGA-BASED PROGRAM ON THE SOCIAL EMOTIONAL AND PSYCHOLOGICAL HEALTH OF CHILDREN, SOCIAL SKILLS AND QUALITY OF LIFE",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 68,
+    "conditions": [
+      "Preschool",
+      "Yoga",
+      "Massage",
+      "Psychological Well-Being",
+      "Quality of Life"
+    ],
+    "interventions": [
+      {
+        "name": "Music Activities, Yoga, Massage",
+        "type": "BEHAVIORAL"
+      }
+    ],
+    "locations": [],
+    "start_date": "2023-10-01",
+    "completion_date": "2024-03-01",
+    "last_update": "2023-05-26",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05891691"
   },
   {
     "nct_id": "NCT05451888",
@@ -5051,6 +4863,36 @@
     "url": "https://clinicaltrials.gov/study/NCT05610046"
   },
   {
+    "nct_id": "NCT05016375",
+    "title": "Perceptions of Passive Heating in Individuals With T2DM",
+    "status": "COMPLETED",
+    "study_type": "OBSERVATIONAL",
+    "phases": [],
+    "enrollment": 11,
+    "conditions": [
+      "Type 2 Diabetes"
+    ],
+    "interventions": [
+      {
+        "name": "Interview",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Department of Sport and Exercise Science, Portsmouth, Hampshire, United Kingdom"
+    ],
+    "start_date": "2022-06-28",
+    "completion_date": "2023-03-21",
+    "last_update": "2023-04-20",
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05016375"
+  },
+  {
     "nct_id": "NCT05237219",
     "title": "Heat Therapy in Patients With Type 2 Diabetes Mellitus",
     "status": "WITHDRAWN",
@@ -5086,74 +4928,6 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT05237219"
-  },
-  {
-    "nct_id": "NCT05823350",
-    "title": "The Effect of Abdominal Massage on Pain and Distention After Colonoscopy",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 60,
-    "conditions": [
-      "Colonoscopy",
-      "Pain, Abdominal",
-      "Massage",
-      "Distension; Bowel",
-      "Patients Care",
-      "Nursing"
-    ],
-    "interventions": [
-      {
-        "name": "Abdominal massage",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Trakya University, Edirne, Turkey (Türkiye)"
-    ],
-    "start_date": "2019-09-15",
-    "completion_date": "2022-09-15",
-    "last_update": "2023-04-10",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05823350"
-  },
-  {
-    "nct_id": "NCT05796856",
-    "title": "Effect of Different Wavelengths of Repeated Low-Level Light Therapy on Choroidal and Retinal Blood Flow Among Adults",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 24,
-    "conditions": [
-      "Choroid",
-      "Retina"
-    ],
-    "interventions": [
-      {
-        "name": "repeated low level light device (Eyerising [Suzhou Xuanjia Optoelectronics Technology)",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [],
-    "start_date": "2023-04-08",
-    "completion_date": "2023-07-15",
-    "last_update": "2023-04-03",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05796856"
   },
   {
     "nct_id": "NCT05805540",
@@ -5205,119 +4979,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05805540"
   },
   {
-    "nct_id": "NCT05797818",
-    "title": "Red Light Photobiomodulation and Topical Disinfectants",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "enrollment": 28,
-    "conditions": [
-      "Healthcare Associated Infection",
-      "Nosocomial Infection",
-      "Surgical Site Infection"
-    ],
-    "interventions": [
-      {
-        "name": "Methylene Blue Only",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Chlorhexidine Gluconate Only",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Methylene Blue + Chlorhexidine Gluconate",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Light Only",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Ondine Research Laboratories, Bothell, Washington, United States"
-    ],
-    "start_date": "2023-01-10",
-    "completion_date": "2023-02-08",
-    "last_update": "2023-03-21",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05797818"
-  },
-  {
-    "nct_id": "NCT05127577",
-    "title": "Effect of Abdominal Massage on Excretory Activity and Pulmonary Function Tests in Patients After Surgery",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 78,
-    "conditions": [
-      "Intraabdominal Pressure"
-    ],
-    "interventions": [
-      {
-        "name": "Abdominal massage",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Mersin Univercity, Mersin, Turkey (Türkiye)"
-    ],
-    "start_date": "2021-12-30",
-    "completion_date": "2022-09-30",
-    "last_update": "2023-03-14",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05127577"
-  },
-  {
-    "nct_id": "NCT05242991",
-    "title": "Effectiveness of Photobiomodulation Protocols in Radiation-induced Oral Side Effects in H&N Cancer Patients",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 132,
-    "conditions": [
-      "Mucositis",
-      "Xerostomia",
-      "Hyposalivation"
-    ],
-    "interventions": [
-      {
-        "name": "Photobiomodulation therapy",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Federal University of Rio Grande do Sul, Porto Alegre, Rio Grande do Sul, Brazil"
-    ],
-    "start_date": "2021-03-01",
-    "completion_date": "2024-10-01",
-    "last_update": "2023-03-07",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05242991"
-  },
-  {
     "nct_id": "NCT05757518",
     "title": "Post-exercise Recovery of DOMS in Recreational Athletes",
     "status": "COMPLETED",
@@ -5352,38 +5013,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05757518"
   },
   {
-    "nct_id": "NCT05714137",
-    "title": "Reducing the Risk of Phlebitis From Peripheral Venous Catheter",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 36,
-    "conditions": [
-      "Phlebitis"
-    ],
-    "interventions": [
-      {
-        "name": "Evaluation of the Effect of Proximal Massage and Fist Clenching in Reducing the Risk of Phlebitis From Peripheral Venous Catheter",
-        "type": "BEHAVIORAL"
-      }
-    ],
-    "locations": [
-      "Kahramanmaras Sutcu Imam University, Karaman, Kahramanmaraş, Turkey (Türkiye)"
-    ],
-    "start_date": "2022-10-01",
-    "completion_date": "2022-11-30",
-    "last_update": "2023-02-03",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05714137"
-  },
-  {
     "nct_id": "NCT04249700",
     "title": "Investigating the Effect of Single-session Sauna Use on Body Temperature",
     "status": "COMPLETED",
@@ -5416,41 +5045,40 @@
     "url": "https://clinicaltrials.gov/study/NCT04249700"
   },
   {
-    "nct_id": "NCT04619121",
-    "title": "Near-infrared Radiation-transcranial Photobiomodulation for Major Depressive Disorder",
+    "nct_id": "NCT05686460",
+    "title": "Effect of Hegu Point Ice Massage and Music in Dysmenorrhea",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 48,
+    "enrollment": 129,
     "conditions": [
-      "Major Depressive Disorder",
-      "Oxidative Stress"
+      "Primary Dysmenorrhea"
     ],
     "interventions": [
       {
-        "name": "NIR-tPBM",
-        "type": "DEVICE"
+        "name": "ice massage",
+        "type": "BEHAVIORAL"
       },
       {
-        "name": "Sham device",
-        "type": "DEVICE"
+        "name": "music medicine",
+        "type": "BEHAVIORAL"
       }
     ],
     "locations": [
-      "China Medical University Beigang Hospital, Beigang, Yunlin County, Taiwan"
+      "Celal Bayar University, Manisa, Uncubozköy, Turkey (Türkiye)"
     ],
-    "start_date": "2020-12-21",
-    "completion_date": "2022-07-31",
-    "last_update": "2022-12-31",
+    "start_date": "2021-10-20",
+    "completion_date": "2022-06-30",
+    "last_update": "2023-01-13",
     "topics": [
-      "photobiomodulation"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Photobiomodulation / Red Light"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04619121"
+    "url": "https://clinicaltrials.gov/study/NCT05686460"
   },
   {
     "nct_id": "NCT05590754",
@@ -5490,6 +5118,76 @@
     "url": "https://clinicaltrials.gov/study/NCT05590754"
   },
   {
+    "nct_id": "NCT05535452",
+    "title": "Photobiomodulation for Prevention of Radiodermatitis in Women With Breast Cancer Undergoing Adjuvant Radiotherapy",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 148,
+    "conditions": [
+      "Radiodermatitis"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation through LED board",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [],
+    "start_date": "2023-02-06",
+    "completion_date": "2025-02-06",
+    "last_update": "2022-09-06",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05535452"
+  },
+  {
+    "nct_id": "NCT04227340",
+    "title": "Prevention of Oral Mucositis Using Photobiomodulation Therapy",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 43,
+    "conditions": [
+      "Oral Mucositis"
+    ],
+    "interventions": [
+      {
+        "name": "Photobiomodulation Therapy (PBM)",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Pain and Oral Function Assessment",
+        "type": "OTHER"
+      },
+      {
+        "name": "Parent-Reported Satisfaction Survey",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "St. Jude Children's Research Hospital, Memphis, Tennessee, United States"
+    ],
+    "start_date": "2020-02-04",
+    "completion_date": "2021-05-30",
+    "last_update": "2022-09-06",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04227340"
+  },
+  {
     "nct_id": "NCT02598258",
     "title": "Hemodynamic Effects of Dry Sauna Followed by Cold Water Immersion in Healthy Subjects",
     "status": "COMPLETED",
@@ -5525,36 +5223,110 @@
     "url": "https://clinicaltrials.gov/study/NCT02598258"
   },
   {
-    "nct_id": "NCT03768947",
-    "title": "Heat Therapy for Fibromyalgia",
+    "nct_id": "NCT04613843",
+    "title": "Cold Water Immersion Stirring in Hyperthermic Individuals",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 8,
+    "enrollment": 16,
     "conditions": [
-      "Fibromyalgia"
+      "Hyperthermia"
     ],
     "interventions": [
       {
-        "name": "Heat therapy via hot water immersion",
+        "name": "Water Stirring",
+        "type": "OTHER"
+      },
+      {
+        "name": "No Water Stirring",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "University of Kansas Medical Center, Kansas City, Kansas, United States"
+      "Center for Research and Exercise in Special Environments, Buffalo, New York, United States"
     ],
-    "start_date": "2019-07-19",
-    "completion_date": "2020-03-10",
-    "last_update": "2022-06-14",
+    "start_date": "2019-10-23",
+    "completion_date": "2022-05-01",
+    "last_update": "2022-07-22",
     "topics": [
-      "sauna-heat-therapy"
+      "cold-water-immersion"
     ],
     "topic_names": [
-      "Sauna & Heat Therapy"
+      "Cold-Water Immersion"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT03768947"
+    "url": "https://clinicaltrials.gov/study/NCT04613843"
+  },
+  {
+    "nct_id": "NCT04593342",
+    "title": "Photobiomodulation Laser Therapy Following Arthroscopic Rotator Cuff Repair",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 53,
+    "conditions": [
+      "Rotator Cuff Tears"
+    ],
+    "interventions": [
+      {
+        "name": "B-Cure Pro",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Sham",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Holy Family Hospital, Nazareth, Israel"
+    ],
+    "start_date": "2020-11-26",
+    "completion_date": "2022-04-11",
+    "last_update": "2022-04-27",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04593342"
+  },
+  {
+    "nct_id": "NCT05336981",
+    "title": "Effect of Photobiomodulation for Patients With Xerostomia",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 60,
+    "conditions": [
+      "Photobiomodulation",
+      "Low-Level Light Therapy"
+    ],
+    "interventions": [
+      {
+        "name": "Low-Level Light Therapy",
+        "type": "RADIATION"
+      }
+    ],
+    "locations": [
+      "Lopez-Jornet Pia, Murcia, N/A = Not Applicable, Spain",
+      "Pia Lopez Jornet, Murcia, Spain"
+    ],
+    "start_date": "2020-01-01",
+    "completion_date": "2022-01-26",
+    "last_update": "2022-04-13",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT05336981"
   },
   {
     "nct_id": "NCT05296200",
@@ -5586,6 +5358,47 @@
       "Floatation Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT05296200"
+  },
+  {
+    "nct_id": "NCT04125498",
+    "title": "The S-CARE Trial: Manual Treatment for C-sections Scars, a Pilot Study.",
+    "status": "SUSPENDED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 50,
+    "conditions": [
+      "Cesarean Section Complications",
+      "Cesarean Section; Complications, Wound, Infection (Following Delivery)"
+    ],
+    "interventions": [
+      {
+        "name": "Osteopathic treatment",
+        "type": "OTHER"
+      },
+      {
+        "name": "Placebo treatment",
+        "type": "OTHER"
+      },
+      {
+        "name": "Self-massage",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Studio Osteopatico Busto Arsizio, Busto Arsizio, Varese, Italy"
+    ],
+    "start_date": "2019-12-01",
+    "completion_date": "2025-12-01",
+    "last_update": "2022-03-21",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04125498"
   },
   {
     "nct_id": "NCT05035004",
@@ -5702,44 +5515,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05270187"
   },
   {
-    "nct_id": "NCT04908332",
-    "title": "Effect of Kangaroo Baby Massage on Mother-infant Interaction at Home",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 68,
-    "conditions": [
-      "Premature",
-      "Low Birth Weight",
-      "Mother-Infant Interaction",
-      "Gain, Weight",
-      "Depression, Post-Partum",
-      "Breastfeeding",
-      "Feeding, Breast"
-    ],
-    "interventions": [
-      {
-        "name": "Kangaroo Baby Massage",
-        "type": "BEHAVIORAL"
-      }
-    ],
-    "locations": [
-      "Programa canguro ambulatorio, Bogotá, Colombia"
-    ],
-    "start_date": "2021-07-22",
-    "completion_date": "2021-12-16",
-    "last_update": "2022-03-03",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT04908332"
-  },
-  {
     "nct_id": "NCT04196686",
     "title": "Ice Immersion Using Virtual Reality & Augmented Reality",
     "status": "COMPLETED",
@@ -5845,38 +5620,6 @@
     "url": "https://clinicaltrials.gov/study/NCT03416998"
   },
   {
-    "nct_id": "NCT05232513",
-    "title": "The Effect of Hand Massage Applied Before Cataract Surgery on Anxiety, Surgical Fear, Pain and Physiological Parameters",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 60,
-    "conditions": [
-      "Cataract Surgery"
-    ],
-    "interventions": [
-      {
-        "name": "Hand massage",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Erciyes university, Kayseri, Turkey (Türkiye)"
-    ],
-    "start_date": "2020-12-24",
-    "completion_date": "2021-05-31",
-    "last_update": "2022-01-29",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05232513"
-  },
-  {
     "nct_id": "NCT04540718",
     "title": "Exercise and Sauna on Blood Pressure and Cardiovascular Health",
     "status": "COMPLETED",
@@ -5915,182 +5658,90 @@
     "url": "https://clinicaltrials.gov/study/NCT04540718"
   },
   {
-    "nct_id": "NCT05094726",
-    "title": "Effect of PBM on Functional Capacity and Fatigability in Post Covid-19 Elderly",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 100,
-    "conditions": [
-      "Post Covid-19 Elderly"
-    ],
-    "interventions": [
-      {
-        "name": "photobiomodulation",
-        "type": "RADIATION"
-      },
-      {
-        "name": "placebo intervention by photobiomodulation device",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Al Agouza Outpatient Clinic, Giza, Egypt"
-    ],
-    "start_date": "2021-09-08",
-    "completion_date": "2021-11-15",
-    "last_update": "2021-10-23",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT05094726"
-  },
-  {
-    "nct_id": "NCT03924011",
-    "title": "Photobiomodulation Therapy for the Prevention of Acute Radiodermatitis in Breast Cancer Patients Undergoing Radiotherapy",
+    "nct_id": "NCT04292665",
+    "title": "Effects of Classical Massage and Benson Relaxation Exercise on Heart Failure Patients",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 71,
+    "enrollment": 72,
     "conditions": [
-      "Radiodermatitis",
-      "Breast Cancer"
+      "Heart Failure",
+      "Symptoms and Signs",
+      "Quality of Life"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation therapy (PBMT)",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Sham laser",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Ziekenhuis Oost-Limburg Campus St.-Jan, Genk, Limburg, Belgium",
-      "Jessa Ziekenhuis, Hasselt, Belgium"
-    ],
-    "start_date": "2020-07-01",
-    "completion_date": "2021-06-01",
-    "last_update": "2021-08-31",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT03924011"
-  },
-  {
-    "nct_id": "NCT03391271",
-    "title": "PBMT for the Prevention of CIPN",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 53,
-    "conditions": [
-      "Breast Cancer"
-    ],
-    "interventions": [
-      {
-        "name": "photobiomodulation therapy (PBMT)",
-        "type": "OTHER"
-      },
-      {
-        "name": "sham laser sessions",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Jessa Ziekenhuis, Hasselt, Belgium"
-    ],
-    "start_date": "2017-11-13",
-    "completion_date": "2021-06-22",
-    "last_update": "2021-08-31",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT03391271"
-  },
-  {
-    "nct_id": "NCT04941859",
-    "title": "Medicine Acuity Patching Combined Massage in the Treatment of Patients With Acute Poisoning",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 30,
-    "conditions": [
-      "Poisoning Patients"
-    ],
-    "interventions": [
-      {
-        "name": "acupoint massage and application",
+        "name": "Classical Massage",
         "type": "BEHAVIORAL"
+      },
+      {
+        "name": "Benson Relaxation Exercise",
+        "type": "BEHAVIORAL"
+      },
+      {
+        "name": "Control",
+        "type": "OTHER"
       }
     ],
     "locations": [
-      "2nd Affiliated Hospital, School of Medicine, Zhejiang University, China, Hanzhou, Zhejiang, China"
+      "Ankara University Medical Faculty Ibni Sina Hospital Cardiology Clinic, Ankara, Turkey (Türkiye)"
     ],
-    "start_date": "2021-03-08",
-    "completion_date": "2021-12-31",
-    "last_update": "2021-06-18",
+    "start_date": "2019-10-15",
+    "completion_date": "2020-06-15",
+    "last_update": "2021-09-20",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04941859"
+    "url": "https://clinicaltrials.gov/study/NCT04292665"
   },
   {
-    "nct_id": "NCT04934709",
-    "title": "Photobiomodulation Therapy Combined With Static Magnetic Field on the Subsequent Performance",
+    "nct_id": "NCT04020861",
+    "title": "Photobiomodulation Therapy and Transcutaneous Electrical Nerve Stimulation on Chronic Neck Pain Patients",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 12,
+    "enrollment": 144,
     "conditions": [
-      "Skeletal Muscle Performance"
+      "Chronic Neck Pain"
     ],
     "interventions": [
       {
-        "name": "Active PBMT-sMF",
+        "name": "Active PBM",
         "type": "DEVICE"
       },
       {
-        "name": "Placebo PBMT-sMF",
+        "name": "Active TENS",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Placebo PBM",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Placebo TENS",
         "type": "DEVICE"
       }
     ],
     "locations": [
-      "Laboratory of Phototherapy and Innovative Technologies in Health, São Paulo, Brazil"
+      "Federal University São Carlos, São Carlos, São Paulo, Brazil"
     ],
-    "start_date": "2015-05",
-    "completion_date": "2015-09",
-    "last_update": "2021-06-18",
+    "start_date": "2020-01-06",
+    "completion_date": "2021-07-25",
+    "last_update": "2021-09-03",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04934709"
+    "url": "https://clinicaltrials.gov/study/NCT04020861"
   },
   {
     "nct_id": "NCT04841733",
@@ -6133,6 +5784,74 @@
       "Cold-Water Immersion"
     ],
     "url": "https://clinicaltrials.gov/study/NCT04841733"
+  },
+  {
+    "nct_id": "NCT04815421",
+    "title": "Deep Tissue Massage on Stiff-neck Syndrome",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 200,
+    "conditions": [
+      "Massage",
+      "Meridian",
+      "Pain"
+    ],
+    "interventions": [
+      {
+        "name": "the paste group",
+        "type": "OTHER"
+      },
+      {
+        "name": "the meridian group",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "The Affiliated Hospital of Qingdao University, Qingdao, Shandong, China"
+    ],
+    "start_date": "2019-03-01",
+    "completion_date": "2021-05-01",
+    "last_update": "2021-04-18",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04815421"
+  },
+  {
+    "nct_id": "NCT04823507",
+    "title": "Photobiomodulation for Concussions: the Use of the ImPACT® Test as an Assessment Tool",
+    "status": "COMPLETED",
+    "study_type": "OBSERVATIONAL",
+    "phases": [],
+    "enrollment": 35,
+    "conditions": [
+      "Mild Traumatic Brain Injury"
+    ],
+    "interventions": [
+      {
+        "name": "BIOFLEX DUO+",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Meditech Rehabilitation Centre, Toronto, Ontario, Canada"
+    ],
+    "start_date": "2021-03-26",
+    "completion_date": "2021-03-29",
+    "last_update": "2021-03-30",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04823507"
   },
   {
     "nct_id": "NCT03972007",
@@ -6235,101 +5954,112 @@
     "url": "https://clinicaltrials.gov/study/NCT04793542"
   },
   {
-    "nct_id": "NCT04287725",
-    "title": "Effects of Laser Therapy and Exercise in Participants With Chronic Low Back Pain",
-    "status": "UNKNOWN",
+    "nct_id": "NCT04084600",
+    "title": "Effects of Manual Therapy on Chronic Pain and Functionality of Breast Cancer Survivors",
+    "status": "TERMINATED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 130,
+    "enrollment": 10,
     "conditions": [
-      "Low Back Pain (LBP)"
+      "Breast Cancer"
     ],
     "interventions": [
       {
-        "name": "exercise + photobiomodulation therapy",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [],
-    "start_date": "2021-06-02",
-    "completion_date": "2022-12-31",
-    "last_update": "2021-03-03",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT04287725"
-  },
-  {
-    "nct_id": "NCT04636372",
-    "title": "Effect of Meibomian Gland Related Therapy on the Morphology of Meibomian Gland",
-    "status": "WITHDRAWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 0,
-    "conditions": [
-      "Xerophthalmia"
-    ],
-    "interventions": [
-      {
-        "name": "Intense pulsed light therapy",
-        "type": "DEVICE"
+        "name": "Kinesiotherapy Protocol",
+        "type": "OTHER"
       },
       {
-        "name": "Hot compress massage",
+        "name": "Manual Therapy Protocol",
+        "type": "OTHER"
+      },
+      {
+        "name": "Traditional Massage",
         "type": "OTHER"
       }
     ],
-    "locations": [],
-    "start_date": "2020-09-01",
-    "completion_date": "2021-01-31",
-    "last_update": "2020-11-12",
+    "locations": [
+      "Santa Catarina State University, Florianópolis, Santa Catarina, Brazil"
+    ],
+    "start_date": "2019-11-01",
+    "completion_date": "2020-02-27",
+    "last_update": "2021-02-23",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04636372"
+    "url": "https://clinicaltrials.gov/study/NCT04084600"
   },
   {
-    "nct_id": "NCT03381027",
-    "title": "BABY SMART (Study of Massage Therapy, Sleep And neurodevelopMenT)",
+    "nct_id": "NCT04765891",
+    "title": "Positional Release Therapy and Therapeutic Massage Reduce Muscle Trigger and Tender Points",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 408,
+    "enrollment": 60,
     "conditions": [
-      "Sleep",
-      "Neurodevelopmental Disorders"
+      "Trigger Point Pain, Myofascial"
     ],
     "interventions": [
       {
-        "name": "Baby Massage",
-        "type": "PROCEDURE"
+        "name": "Positional release therapy",
+        "type": "OTHER"
+      },
+      {
+        "name": "Therapeutic Massage",
+        "type": "OTHER"
       }
     ],
     "locations": [
-      "Cork University Maternity Hospital, Cork, Munster, Ireland"
+      "Brigham Young University, Provo, Utah, United States"
     ],
-    "start_date": "2017-06-05",
-    "completion_date": "2020-06-09",
-    "last_update": "2020-10-27",
+    "start_date": "2017-12-05",
+    "completion_date": "2018-02-09",
+    "last_update": "2021-02-18",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT03381027"
+    "url": "https://clinicaltrials.gov/study/NCT04765891"
+  },
+  {
+    "nct_id": "NCT03030482",
+    "title": "Evaluation of Touch Massage on Anxiety in Critically Ill Patients",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 70,
+    "conditions": [
+      "Anxiety"
+    ],
+    "interventions": [
+      {
+        "name": "touch massage",
+        "type": "PROCEDURE"
+      }
+    ],
+    "locations": [
+      "Versailles Hospital, Le Chesnay, Yvelines, France"
+    ],
+    "start_date": "2017-04-20",
+    "completion_date": "2020-04-30",
+    "last_update": "2021-02-11",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03030482"
   },
   {
     "nct_id": "NCT04425330",
@@ -6362,12 +6092,10 @@
     "completion_date": "2022-02-03",
     "last_update": "2020-10-06",
     "topics": [
-      "exercise-recovery",
-      "photobiomodulation"
+      "exercise-recovery"
     ],
     "topic_names": [
-      "Exercise Recovery",
-      "Photobiomodulation / Red Light"
+      "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT04425330"
   },
@@ -6446,6 +6174,74 @@
     "url": "https://clinicaltrials.gov/study/NCT04155268"
   },
   {
+    "nct_id": "NCT04391712",
+    "title": "Photobiomodulation Laser Therapy for COVID-19 Positive Patients With Pulmonary Disease",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "PHASE2"
+    ],
+    "enrollment": 10,
+    "conditions": [
+      "COVID-19"
+    ],
+    "interventions": [
+      {
+        "name": "MLS Laser",
+        "type": "DEVICE"
+      },
+      {
+        "name": "Regular Inpatient Medical Care",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Lowell General Hospital, Lowell, Massachusetts, United States"
+    ],
+    "start_date": "2020-04-30",
+    "completion_date": "2020-07-16",
+    "last_update": "2020-08-03",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04391712"
+  },
+  {
+    "nct_id": "NCT03420456",
+    "title": "Transcranial Pulse Near-Infrared Light in Generalized Anxiety Disorder: a Placebo-Controlled Study",
+    "status": "TERMINATED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 17,
+    "conditions": [
+      "Generalized Anxiety Disorder"
+    ],
+    "interventions": [
+      {
+        "name": "Transcranial Light Therapy",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Massachusetts General Hospital- Center for Anxiety and Traumatic Stress Disorders, Boston, Massachusetts, United States"
+    ],
+    "start_date": "2018-09-24",
+    "completion_date": "2019-05-06",
+    "last_update": "2020-08-03",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03420456"
+  },
+  {
     "nct_id": "NCT04349085",
     "title": "Effects of Photobiomodulation Therapy Combined With Static Magnetic Field in CrossFit® Athletes",
     "status": "COMPLETED",
@@ -6514,39 +6310,48 @@
     "url": "https://clinicaltrials.gov/study/NCT03420391"
   },
   {
-    "nct_id": "NCT04361773",
-    "title": "Effect of Photobiomodulation on the Treatment of Soft Tissue Traumatic Injuries",
-    "status": "UNKNOWN",
+    "nct_id": "NCT04356911",
+    "title": "The Strontium Chloride Associated With Photobiomodulation in the Control of Post-bleaching Sensitivity",
+    "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "PHASE1",
-      "PHASE2"
+      "NA"
     ],
-    "enrollment": 84,
+    "enrollment": 50,
     "conditions": [
-      "Soft Tissue Injuries"
+      "Dentin Sensitivity"
     ],
     "interventions": [
       {
-        "name": "Photobiomodulation",
-        "type": "RADIATION"
+        "name": "PLACEBO (Negative Control)",
+        "type": "OTHER"
       },
       {
-        "name": "Sham Photobiomodulation",
+        "name": "FBM",
+        "type": "OTHER"
+      },
+      {
+        "name": "ESTRÔNCIO",
+        "type": "OTHER"
+      },
+      {
+        "name": "FBM+ESTRÔNCIO",
         "type": "OTHER"
       }
     ],
-    "locations": [],
-    "start_date": "2020-05-30",
-    "completion_date": "2021-12-30",
-    "last_update": "2020-04-22",
+    "locations": [
+      "Para's Federal University, Belém, Pará, Brazil"
+    ],
+    "start_date": "2018-08-01",
+    "completion_date": "2019-11-15",
+    "last_update": "2020-04-18",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04361773"
+    "url": "https://clinicaltrials.gov/study/NCT04356911"
   },
   {
     "nct_id": "NCT04190264",
@@ -6585,102 +6390,36 @@
     "url": "https://clinicaltrials.gov/study/NCT04190264"
   },
   {
-    "nct_id": "NCT01672710",
-    "title": "Gulf War Illness: Evaluation of an Innovative Detoxification Program",
+    "nct_id": "NCT04276402",
+    "title": "Effect of Photobiomodulation by 808nm Diode Laser on the Stability of Orthodontic Mini-implants.",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "PHASE2"
-    ],
-    "enrollment": 32,
-    "conditions": [
-      "Gulf War Illness"
-    ],
-    "interventions": [
-      {
-        "name": "plain crystalline niacin, exercise, sauna",
-        "type": "DRUG"
-      }
-    ],
-    "locations": [
-      "Severna Park Health and Wellness Center, Annapolis, Maryland, United States"
-    ],
-    "start_date": "2010-04",
-    "completion_date": "2015-12",
-    "last_update": "2020-04-06",
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT01672710"
-  },
-  {
-    "nct_id": "NCT04003077",
-    "title": "Laser Meridian Massage in Heroin Addicts",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
       "NA"
     ],
-    "enrollment": 30,
+    "enrollment": 22,
     "conditions": [
-      "Heroin Dependence"
+      "Malocclusion, Angle Class II"
     ],
     "interventions": [
       {
-        "name": "laser meridian massage",
-        "type": "DEVICE"
+        "name": "Irradiation of implants with 808nm laser",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "Kaohsiung Chang Gung Memorial Hospital, Kaohsiung City, Taiwan"
+      "Private Dental Healtcare, Kościan, Poland"
     ],
-    "start_date": "2019-02-26",
-    "completion_date": "2020-04-16",
-    "last_update": "2020-03-13",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT04003077"
-  },
-  {
-    "nct_id": "NCT04308421",
-    "title": "Efficacy of Red Light in the Treatment of Pigmentary Disorders",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 45,
-    "conditions": [
-      "Melasma",
-      "Lichen Planus Pigmentosus",
-      "Vitiligo"
-    ],
-    "interventions": [
-      {
-        "name": "Red light",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "The Skin Care Centre, Vancouver General Hospital, Vancouver, British Columbia, Canada"
-    ],
-    "start_date": "2020-03-01",
-    "completion_date": "2020-09",
-    "last_update": "2020-03-11",
+    "start_date": "2019-07-05",
+    "completion_date": "2019-11-02",
+    "last_update": "2020-02-17",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04308421"
+    "url": "https://clinicaltrials.gov/study/NCT04276402"
   },
   {
     "nct_id": "NCT04198532",
@@ -6789,40 +6528,114 @@
     "url": "https://clinicaltrials.gov/study/NCT03695458"
   },
   {
-    "nct_id": "NCT03879226",
-    "title": "Effects of Photobiomodulation Therapy in Aerobic Training and Detraining in Humans",
-    "status": "COMPLETED",
+    "nct_id": "NCT04145999",
+    "title": "Association of Photobiomodulation With Platelet Rich Plasma Intradermal Injection for Facial Rejuvenation",
+    "status": "UNKNOWN",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "NA"
+      "PHASE2"
     ],
-    "enrollment": 60,
+    "enrollment": 96,
     "conditions": [
-      "Aerobic Endurance"
+      "Wrinkle"
     ],
     "interventions": [
       {
-        "name": "PBMT",
-        "type": "DEVICE"
+        "name": "PRP application",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Placebo",
-        "type": "DEVICE"
+        "name": "Placebo PRP application",
+        "type": "OTHER"
+      },
+      {
+        "name": "Photobiomodulation",
+        "type": "RADIATION"
+      },
+      {
+        "name": "Placebo Photobiomodulation",
+        "type": "OTHER"
       }
     ],
-    "locations": [
-      "Laboratory of Phototherapy and Innovative Technologies in Health, São Paulo, São Paulo, Brazil"
-    ],
-    "start_date": "2019-03-25",
-    "completion_date": "2019-08-25",
-    "last_update": "2019-08-30",
+    "locations": [],
+    "start_date": "2020-01-10",
+    "completion_date": "2021-12-10",
+    "last_update": "2019-10-29",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT03879226"
+    "url": "https://clinicaltrials.gov/study/NCT04145999"
+  },
+  {
+    "nct_id": "NCT04139759",
+    "title": "THE EFFECT OF HAND AND FOOT MASSAGE ON FATIGUE IN HEMODIALYSIS PATIENTS",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 84,
+    "conditions": [
+      "Hemodialysis Patients"
+    ],
+    "interventions": [
+      {
+        "name": "hand massage",
+        "type": "OTHER"
+      },
+      {
+        "name": "foot massage",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "Batman Regional State Hospital, Batman, Turkey (Türkiye)"
+    ],
+    "start_date": "2018-10-19",
+    "completion_date": "2019-02-11",
+    "last_update": "2019-10-24",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04139759"
+  },
+  {
+    "nct_id": "NCT03437967",
+    "title": "Effect of LASER Photobiomodulation Therapy on Chronic Pain and Opioid Weaning",
+    "status": "TERMINATED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 12,
+    "conditions": [
+      "Chronic Pain"
+    ],
+    "interventions": [
+      {
+        "name": "LightForce EXPi",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [
+      "Sharp Alison DeRose Rehabilitation Center, San Diego, California, United States"
+    ],
+    "start_date": "2018-08-01",
+    "completion_date": "2019-06-01",
+    "last_update": "2019-08-21",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03437967"
   },
   {
     "nct_id": "NCT03618524",
@@ -6857,82 +6670,112 @@
     "url": "https://clinicaltrials.gov/study/NCT03618524"
   },
   {
-    "nct_id": "NCT04022252",
-    "title": "Investigation of the Photobiomodulation Applications",
-    "status": "UNKNOWN",
+    "nct_id": "NCT04034849",
+    "title": "Effects of Photobiomodulation in Burning Mouth Syndrome",
+    "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 24,
+    "enrollment": 20,
     "conditions": [
-      "Orthodontic Tooth Movement"
+      "Burning Mouth Syndrome"
     ],
     "interventions": [
       {
-        "name": "Cheese dental laser",
-        "type": "DEVICE"
-      },
-      {
-        "name": "OrthoPulse",
-        "type": "DEVICE"
+        "name": "Photobiomodulation",
+        "type": "RADIATION"
       },
       {
         "name": "Placebo",
-        "type": "OTHER"
+        "type": "RADIATION"
       }
     ],
-    "locations": [],
-    "start_date": "2019-08",
-    "completion_date": "2020-02",
-    "last_update": "2019-07-17",
+    "locations": [
+      "Universidad Complutense de Madrid, Madrid, Spain"
+    ],
+    "start_date": "2018-04-01",
+    "completion_date": "2019-06-30",
+    "last_update": "2019-07-24",
     "topics": [
       "photobiomodulation"
     ],
     "topic_names": [
       "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT04022252"
+    "url": "https://clinicaltrials.gov/study/NCT04034849"
   },
   {
-    "nct_id": "NCT00643162",
-    "title": "Combination Lexapro and Massage for Treatment of Depression in Older Adults",
-    "status": "TERMINATED",
+    "nct_id": "NCT04003545",
+    "title": "Application of LED Photobiomodulation in the Treatment of Chronic Low Back Pain",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "enrollment": 76,
+    "conditions": [
+      "Low Back Pain"
+    ],
+    "interventions": [
+      {
+        "name": "LED Photobiomodulation",
+        "type": "RADIATION"
+      },
+      {
+        "name": "Placebo LED Photobiomodulation",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [],
+    "start_date": "2019-08-01",
+    "completion_date": "2020-12-01",
+    "last_update": "2019-06-28",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04003545"
+  },
+  {
+    "nct_id": "NCT03229330",
+    "title": "Low-level Light Therapy on Treatment of Venous Ulcers Assesed by Nursing Outcome Classification (NOC)",
+    "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 17,
+    "enrollment": 40,
     "conditions": [
-      "Depression"
+      "Venous Ulcer",
+      "Low-Level Light Therapy"
     ],
     "interventions": [
       {
-        "name": "Lexapro",
-        "type": "DRUG"
+        "name": "Low-level Light Therapy",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Light touch",
-        "type": "BEHAVIORAL"
-      },
-      {
-        "name": "Massage",
-        "type": "BEHAVIORAL"
+        "name": "Conventional treatment",
+        "type": "COMBINATION_PRODUCT"
       }
     ],
     "locations": [
-      "Cedars-Sinai Medical Center Department of Psychiatry and Behavioral Neurosciences, Los Angeles, California, United States"
+      "Hospital de Clínicas de Porto Alegre, Porto Alegre, Rio Grande do Sul, Brazil"
     ],
-    "start_date": "2006-06",
-    "completion_date": "2010-02",
-    "last_update": "2019-05-28",
+    "start_date": "2016-04",
+    "completion_date": "2018-12",
+    "last_update": "2019-02-25",
     "topics": [
-      "massage-therapy"
+      "photobiomodulation"
     ],
     "topic_names": [
-      "Massage Therapy"
+      "Photobiomodulation / Red Light"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT00643162"
+    "url": "https://clinicaltrials.gov/study/NCT03229330"
   },
   {
     "nct_id": "NCT03810989",
@@ -6973,42 +6816,6 @@
     "url": "https://clinicaltrials.gov/study/NCT03810989"
   },
   {
-    "nct_id": "NCT03632096",
-    "title": "Photobiomodulation in Salivary Production of Patients With Xerostomy",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE2"
-    ],
-    "enrollment": 60,
-    "conditions": [
-      "Xerostomia"
-    ],
-    "interventions": [
-      {
-        "name": "Photobiomodulation",
-        "type": "RADIATION"
-      },
-      {
-        "name": "Sham",
-        "type": "RADIATION"
-      }
-    ],
-    "locations": [
-      "UniNove, São Paulo, São Paulo, Brazil"
-    ],
-    "start_date": "2018-09-10",
-    "completion_date": "2018-12-30",
-    "last_update": "2018-10-10",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT03632096"
-  },
-  {
     "nct_id": "NCT02267850",
     "title": "Effect of Intra-Oral Photobiomodulation on Orthodontic Treatment Time",
     "status": "COMPLETED",
@@ -7047,42 +6854,6 @@
       "Photobiomodulation / Red Light"
     ],
     "url": "https://clinicaltrials.gov/study/NCT02267850"
-  },
-  {
-    "nct_id": "NCT03470272",
-    "title": "Effects of Red Light LED Therapy on Body Contouring",
-    "status": "UNKNOWN",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "NA"
-    ],
-    "enrollment": 66,
-    "conditions": [
-      "Obesity"
-    ],
-    "interventions": [
-      {
-        "name": "FB Professional LED Red light therapy",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Effects of Red Light LED Therapy on Body Contouring",
-        "type": "DEVICE"
-      }
-    ],
-    "locations": [
-      "Ligertwood Chiropractic, New Port Richey, Florida, United States"
-    ],
-    "start_date": "2018-09-30",
-    "completion_date": "2018-11-30",
-    "last_update": "2018-08-15",
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT03470272"
   },
   {
     "nct_id": "NCT03620825",
@@ -7149,10 +6920,12 @@
     "completion_date": "2016-07-01",
     "last_update": "2018-07-06",
     "topics": [
-      "cold-water-immersion"
+      "cold-water-immersion",
+      "massage-therapy"
     ],
     "topic_names": [
-      "Cold-Water Immersion"
+      "Cold-Water Immersion",
+      "Massage Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT03578666"
   },
@@ -7229,6 +7002,77 @@
       "Photobiomodulation / Red Light"
     ],
     "url": "https://clinicaltrials.gov/study/NCT03096301"
+  },
+  {
+    "nct_id": "NCT03405350",
+    "title": "Evaluation of Spa Medicine on the Example of Comprehensive Therapy in the Spa Resort Przerzeczyn Zdroj",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 127,
+    "conditions": [
+      "Osteoarthritis",
+      "Degenerative Disc Disease"
+    ],
+    "interventions": [
+      {
+        "name": "Redon-sulfide baths",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Partial Mud Baths",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Kinesiotherapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Terrain Therapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Dry Massage",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Laser Therapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Low-frequency Magnetic Field",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Ultrasonotherapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Cryotherapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Electrotherapy",
+        "type": "PROCEDURE"
+      },
+      {
+        "name": "Light Therapy",
+        "type": "PROCEDURE"
+      }
+    ],
+    "locations": [],
+    "start_date": "2009-01",
+    "completion_date": "2011-12",
+    "last_update": "2018-01-18",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03405350"
   },
   {
     "nct_id": "NCT03386019",
@@ -7320,50 +7164,70 @@
     "url": "https://clinicaltrials.gov/study/NCT02806609"
   },
   {
-    "nct_id": "NCT00293293",
-    "title": "Outcomes in Ovarian Cancer and Fallopian Tube Cancer Patients Using Complementary Alternative Medicine",
+    "nct_id": "NCT03332446",
+    "title": "Influence of Cooling on the Effect of Strength Training",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 43,
+    "enrollment": 11,
     "conditions": [
-      "Ovarian Cancer",
-      "Peritoneal Primary Cancer",
-      "Fallopian Tube Cancer"
+      "Strength Training Effects"
     ],
     "interventions": [
       {
-        "name": "healing touch",
+        "name": "cold water immersion",
         "type": "OTHER"
-      },
-      {
-        "name": "massage therapy",
-        "type": "OTHER"
-      },
-      {
-        "name": "hypnosis",
-        "type": "OTHER"
-      },
-      {
-        "name": "Standard chemotherapy",
-        "type": "DRUG"
       }
     ],
     "locations": [
-      "Masonic Cancer Center at University of Minnesota, Minneapolis, Minnesota, United States"
+      "Saarland University, Saarbrücken, Saarland, Germany"
     ],
-    "start_date": "2005-05",
-    "completion_date": "2010-01",
-    "last_update": "2017-12-03",
+    "start_date": "2014-08",
+    "completion_date": "2017-07",
+    "last_update": "2017-11-14",
     "topics": [
-      "massage-therapy"
+      "cold-water-immersion"
     ],
     "topic_names": [
-      "Massage Therapy"
+      "Cold-Water Immersion"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT00293293"
+    "url": "https://clinicaltrials.gov/study/NCT03332446"
+  },
+  {
+    "nct_id": "NCT03331003",
+    "title": "\"iRestore\" Light Therapy Apparatus",
+    "status": "COMPLETED",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 100,
+    "conditions": [
+      "Alopecia"
+    ],
+    "interventions": [
+      {
+        "name": "low level light therapy",
+        "type": "DEVICE"
+      },
+      {
+        "name": "non-LLLT wavelength group",
+        "type": "DEVICE"
+      }
+    ],
+    "locations": [],
+    "start_date": "2015-03-30",
+    "completion_date": "2016-12-15",
+    "last_update": "2017-10-31",
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT03331003"
   },
   {
     "nct_id": "NCT03094689",
@@ -7402,46 +7266,40 @@
     "url": "https://clinicaltrials.gov/study/NCT03094689"
   },
   {
-    "nct_id": "NCT03080220",
-    "title": "Examining the Effects of Three Soft Tissue Treatments on Functional Movement and Functional Performance Enhancement",
+    "nct_id": "NCT02638740",
+    "title": "To Study the Beneficial Effect of Mustard Oil and Salt Massaging With Oral Prophylaxis in Patients With Gum Diseases",
     "status": "COMPLETED",
     "study_type": "INTERVENTIONAL",
     "phases": [
       "NA"
     ],
-    "enrollment": 48,
+    "enrollment": 54,
     "conditions": [
-      "Functional Performance"
+      "Chronic Periodontitis"
     ],
     "interventions": [
       {
-        "name": "Astym",
-        "type": "DEVICE"
+        "name": "SCALING AND ROOT PLANING (SRP)",
+        "type": "PROCEDURE"
       },
       {
-        "name": "Stick",
-        "type": "DEVICE"
-      },
-      {
-        "name": "Massage",
-        "type": "DEVICE"
+        "name": "MUSTARD OIL AND SALT MASSAGE WITH SRP",
+        "type": "PROCEDURE"
       }
     ],
     "locations": [
-      "University of Saint Francis, Fort Wayne, Indiana, United States",
-      "Huntington University, Huntington, Indiana, United States",
-      "Indiana Wesleyan University, Marion, Indiana, United States"
+      "Govt. College of Dentistry Indore, M.P. India, Indore, M.P, India"
     ],
-    "start_date": "2016-09-01",
-    "completion_date": "2016-09-30",
-    "last_update": "2017-03-16",
+    "start_date": "2015-06",
+    "completion_date": "2015-12",
+    "last_update": "2017-04-14",
     "topics": [
       "massage-therapy"
     ],
     "topic_names": [
       "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT03080220"
+    "url": "https://clinicaltrials.gov/study/NCT02638740"
   },
   {
     "nct_id": "NCT02596542",
@@ -7468,48 +7326,14 @@
     "completion_date": "2016-05",
     "last_update": "2016-08-01",
     "topics": [
+      "cold-water-immersion",
       "exercise-recovery"
     ],
     "topic_names": [
+      "Cold-Water Immersion",
       "Exercise Recovery"
     ],
     "url": "https://clinicaltrials.gov/study/NCT02596542"
-  },
-  {
-    "nct_id": "NCT01926678",
-    "title": "Efficacy of Swedish Massage Therapy on Cancer-related Fatigue in Cancer Survivors",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "PHASE2"
-    ],
-    "enrollment": 66,
-    "conditions": [
-      "Cancer Related Fatigue"
-    ],
-    "interventions": [
-      {
-        "name": "Swedish massage therapy",
-        "type": "OTHER"
-      },
-      {
-        "name": "Light touch therapy",
-        "type": "OTHER"
-      }
-    ],
-    "locations": [
-      "Emory University, Atlanta, Georgia, United States"
-    ],
-    "start_date": "2013-11",
-    "completion_date": "2016-05",
-    "last_update": "2016-07-08",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT01926678"
   },
   {
     "nct_id": "NCT02688972",
@@ -7582,6 +7406,42 @@
     "url": "https://clinicaltrials.gov/study/NCT02588768"
   },
   {
+    "nct_id": "NCT02608151",
+    "title": "Effect in the Short and Medium Term of Different Techniques of Tactile Stimulations on Neurological Development in a Population of Very Preterm Infants",
+    "status": "UNKNOWN",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "NA"
+    ],
+    "enrollment": 36,
+    "conditions": [
+      "Very Preterm Infant"
+    ],
+    "interventions": [
+      {
+        "name": "massage with oil",
+        "type": "OTHER"
+      },
+      {
+        "name": "massage without oil",
+        "type": "OTHER"
+      }
+    ],
+    "locations": [
+      "APHM, Marseille, France"
+    ],
+    "start_date": "2011-09",
+    "completion_date": "2016-04",
+    "last_update": "2015-11-16",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT02608151"
+  },
+  {
     "nct_id": "NCT02499640",
     "title": "The Effects of Cold Water Immersion With Different Dosages (Duration and Temperature Variations) on Heart Rate Variability Post-exercise Recovery",
     "status": "COMPLETED",
@@ -7651,40 +7511,40 @@
     "url": "https://clinicaltrials.gov/study/NCT00000250"
   },
   {
-    "nct_id": "NCT01905098",
-    "title": "Complementary and Alternative Medicine Sauna Detoxification Study: Phase I",
-    "status": "TERMINATED",
+    "nct_id": "NCT01813396",
+    "title": "Prediction of Functional Disability and Clinical Trial in Subjects With Stiff Shoulders",
+    "status": "UNKNOWN",
     "study_type": "INTERVENTIONAL",
     "phases": [
-      "PHASE1"
+      "NA"
     ],
-    "enrollment": 1,
+    "enrollment": 45,
     "conditions": [
-      "Hyperthermia"
+      "Muscle Stiffness"
     ],
     "interventions": [
       {
-        "name": "Sauna Detoxification Protocol",
+        "name": "joint mobilization plus massage",
         "type": "OTHER"
       },
       {
-        "name": "Observation Sessions",
+        "name": "joint mobilization/shoulder physical activity guide",
         "type": "OTHER"
       }
     ],
     "locations": [
-      "Bastyr University Research Institute, Clinical Research Center, Kenmore, Washington, United States"
+      "Physical Therapy Center or Department of Physical Medicine and Rehabilitation at National Taiwan University Hospital, Taipei, Taiwan"
     ],
-    "start_date": "2013-07",
-    "completion_date": "2014-04",
-    "last_update": "2015-04-16",
+    "start_date": "2011-12",
+    "completion_date": "",
+    "last_update": "2013-10-31",
     "topics": [
-      "sauna-heat-therapy"
+      "massage-therapy"
     ],
     "topic_names": [
-      "Sauna & Heat Therapy"
+      "Massage Therapy"
     ],
-    "url": "https://clinicaltrials.gov/study/NCT01905098"
+    "url": "https://clinicaltrials.gov/study/NCT01813396"
   },
   {
     "nct_id": "NCT01793779",
@@ -7761,6 +7621,31 @@
     "url": "https://clinicaltrials.gov/study/NCT01576822"
   },
   {
+    "nct_id": "NCT01656083",
+    "title": "The Compliance of Varenicline With Short-massage",
+    "status": "UNKNOWN",
+    "study_type": "OBSERVATIONAL",
+    "phases": [],
+    "enrollment": 220,
+    "conditions": [
+      "Smoking"
+    ],
+    "interventions": [],
+    "locations": [
+      "MicroCO/SmokeCheck, Beijing, Beijing, Germany"
+    ],
+    "start_date": "2010-05",
+    "completion_date": "2012-12",
+    "last_update": "2012-08-01",
+    "topics": [
+      "massage-therapy"
+    ],
+    "topic_names": [
+      "Massage Therapy"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT01656083"
+  },
+  {
     "nct_id": "NCT00552981",
     "title": "Effectiveness of Local Application of Warm Air in Patients With Common Cold (HELI Study)",
     "status": "COMPLETED",
@@ -7795,43 +7680,6 @@
       "Sauna & Heat Therapy"
     ],
     "url": "https://clinicaltrials.gov/study/NCT00552981"
-  },
-  {
-    "nct_id": "NCT01275482",
-    "title": "Effectiveness of Transverse Friction Massage in Latent Myofascial Trigger Points in Anterior Deltoid Muscle",
-    "status": "COMPLETED",
-    "study_type": "INTERVENTIONAL",
-    "phases": [
-      "EARLY_PHASE1"
-    ],
-    "enrollment": 40,
-    "conditions": [
-      "Myofascial Trigger Points",
-      "Myofascial Pain"
-    ],
-    "interventions": [
-      {
-        "name": "Transverse friction massage (TFM)",
-        "type": "PROCEDURE"
-      },
-      {
-        "name": "Transverse friction massage (TFM)",
-        "type": "PROCEDURE"
-      }
-    ],
-    "locations": [
-      "UCLM, Toledo, Toledo, Spain"
-    ],
-    "start_date": "2011-01",
-    "completion_date": "2011-03",
-    "last_update": "2011-04-06",
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "url": "https://clinicaltrials.gov/study/NCT01275482"
   },
   {
     "nct_id": "NCT00996398",
