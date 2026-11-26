@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-23T19:17:10.440163+00:00",
-  "updated_label": "Nov 23, 2026",
-  "total_studies": 578,
-  "total_trials": 208,
+  "generated_at": "2026-11-26T17:45:48.629735+00:00",
+  "updated_label": "Nov 26, 2026",
+  "total_studies": 579,
+  "total_trials": 215,
   "total_topics": 9,
-  "active_trials": 54,
+  "active_trials": 68,
   "topics": {
     "sauna-heat-therapy": {
-      "studies": 86,
-      "trials": 49,
+      "studies": 87,
+      "trials": 48,
       "designs": {
         "e": 52,
-        "b": 22,
+        "b": 23,
         "d": 8,
         "a": 2,
         "c": 2
@@ -39,11 +39,11 @@
       }
     },
     "contrast-therapy": {
-      "studies": 41,
+      "studies": 42,
       "trials": 2,
       "designs": {
+        "a": 8,
         "e": 20,
-        "a": 7,
         "b": 11,
         "d": 2,
         "c": 1
@@ -51,10 +51,10 @@
     },
     "photobiomodulation": {
       "studies": 118,
-      "trials": 53,
+      "trials": 50,
       "designs": {
-        "b": 39,
-        "e": 46,
+        "b": 40,
+        "e": 45,
         "c": 7,
         "a": 20,
         "d": 6
@@ -72,11 +72,11 @@
       }
     },
     "massage-therapy": {
-      "studies": 96,
-      "trials": 38,
+      "studies": 95,
+      "trials": 44,
       "designs": {
         "e": 22,
-        "a": 23,
+        "a": 22,
         "b": 42,
         "d": 6,
         "c": 3

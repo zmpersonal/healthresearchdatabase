@@ -1,5 +1,148 @@
 [
   {
+    "pmid": "43096111",
+    "title": "Violet Light-Induced Changes in Voice Vitality Indices and Their Associations With Sleep Improvement in Patients With Depression.",
+    "authors": [
+      "Yoshihiro Noda",
+      "Mitsuteru Nakamura",
+      "Motoshi Hayano",
+      "Ryosuke Kitahata",
+      "Shunji Mitsuyoshi",
+      "Shinichi Tokuno",
+      "Masaru Mimura",
+      "Kazuo Tsubota"
+    ],
+    "journal": "Journal of integrative neuroscience",
+    "year": "2026",
+    "doi": "10.31083/JIN55734",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Adult",
+      "Male",
+      "Double-Blind Method",
+      "Major Depressive Disorder",
+      "Middle Aged",
+      "Cross-Over Studies",
+      "Sleep Quality",
+      "Low-Level Light Therapy",
+      "Voice",
+      "Outcome Assessment, Health Care"
+    ],
+    "keywords": [
+      "biomarkers",
+      "depressive disorder",
+      "light",
+      "photobiomodulation therapy",
+      "sleep",
+      "voice"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43096111/"
+  },
+  {
+    "pmid": "43090051",
+    "title": "Photobiomodulation and Pulsed Electromagnetic Fields Produce Distinct and Partly Complementary Response Profiles in IL-1β-Primed SW-1353 Cells.",
+    "authors": [
+      "Marootpong Pooam",
+      "Kanjana Thongyoo",
+      "Khwanchai Kamoltheptawin",
+      "Wanvisa Kodsomboon",
+      "Wanchai Khunnam",
+      "Thawatchai Thoradit",
+      "Nareerat Sutjarit"
+    ],
+    "journal": "Biomolecules",
+    "year": "2026",
+    "doi": "10.3390/biom16111662",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Interleukin-1beta",
+      "Humans",
+      "Electromagnetic Fields",
+      "Low-Level Light Therapy",
+      "Celecoxib",
+      "Cell Line",
+      "Matrix Metalloproteinase 13",
+      "Osteoarthritis",
+      "Gene Expression Regulation"
+    ],
+    "keywords": [
+      "MMP-13",
+      "NF-κB",
+      "SW-1353",
+      "cartilage matrix",
+      "gene expression",
+      "inflammatory response",
+      "osteoarthritis"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43090051/"
+  },
+  {
+    "pmid": "43074777",
+    "title": "Effects of contrast water therapy on fatigue recovery in athletes: systematic review and three-level meta-analysis.",
+    "authors": [
+      "Pu Liang",
+      "Hao Chen",
+      "Peng Liu",
+      "Xin Jiang"
+    ],
+    "journal": "Frontiers in physiology",
+    "year": "2026",
+    "doi": "10.3389/fphys.2026.2004923",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "mesh": [],
+    "keywords": [
+      "athletes",
+      "contrast water therapy",
+      "fatigue indicators",
+      "fatigue recovery",
+      "passive recovery"
+    ],
+    "topics": [
+      "contrast-therapy"
+    ],
+    "topic_names": [
+      "Contrast Therapy"
+    ],
+    "design_class": "a",
+    "design_label": "Systematic review / meta-analysis",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43074777/"
+  },
+  {
     "pmid": "43055965",
     "title": "Impact of photobiomodulation combined with leukocyte- and platelet-rich fibrin on healing, pain, and quality of life after third molar surgery: a randomized split-mouth clinical trial.",
     "authors": [
@@ -2602,6 +2745,65 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42798256/"
   },
   {
+    "pmid": "42785717",
+    "title": "Passive Warm-up via Hot-Water Immersion Provides Similar Cycling Performance Benefits to Active Warm-up During a 12-Minute Cycling Time Trial.",
+    "authors": [
+      "Diego Jaén-Carrillo",
+      "Peter Leo",
+      "Laurin Krohn",
+      "Justin S Lawley",
+      "Robert P Lamberts",
+      "Patrick Rodrigues"
+    ],
+    "journal": "International journal of sports physiology and performance",
+    "year": "2026",
+    "doi": "10.1123/ijspp.2026-0278",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Bicycling",
+      "Immersion",
+      "Cross-Over Studies",
+      "Heart Rate",
+      "Warm-Up Exercise",
+      "Oxygen Consumption",
+      "Hot Temperature",
+      "Male",
+      "Adult",
+      "Female",
+      "Lactic Acid",
+      "Athletic Performance",
+      "Water",
+      "Physical Exertion",
+      "Muscle, Skeletal",
+      "Perception",
+      "Lower Extremity",
+      "Pulmonary Gas Exchange"
+    ],
+    "keywords": [
+      "endurance exercise",
+      "oxygen uptake kinetics",
+      "passive heating",
+      "postactivation potentiation",
+      "preexercise priming"
+    ],
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42785717/"
+  },
+  {
     "pmid": "42785185",
     "title": "'Built with strong foundations, shaped by care and connection': Qualitative findings about the therapeutic relationship from the helping suppOrt individuals pregnant after experiencing a stillbirth (HOPES) study.",
     "authors": [
@@ -3633,6 +3835,56 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42727793/"
   },
   {
+    "pmid": "42721829",
+    "title": "Effectiveness of photobiomodulation therapy associated with multimodal therapeutic intervention program versus multimodal therapeutic intervention program in chronic non-specific neck pain: A randomized controlled trial.",
+    "authors": [
+      "Aron Charles Barbosa da Silva",
+      "Gabriela Nascimento de Santana",
+      "Patrícia Gabrielle Dos Santos",
+      "Carlos Eduardo Girasol",
+      "Adriano Rodrigues de Oliveira",
+      "Almir Vieira Dibai-Filho",
+      "Cid André Fidelis-De-Paula-Gomes"
+    ],
+    "journal": "Brazilian journal of physical therapy",
+    "year": "2026",
+    "doi": "10.1016/j.bjpt.2026.101646",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Neck Pain",
+      "Low-Level Light Therapy",
+      "Combined Modality Therapy",
+      "Chronic Pain",
+      "Kinesiophobia",
+      "Single-Blind Method",
+      "Pain Measurement"
+    ],
+    "keywords": [
+      "Chronic nonspecific neck pain",
+      "Exercise therapy",
+      "Manual therapy",
+      "Pain management",
+      "Photobiomodulation therapy",
+      "Rehabilitation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42721829/"
+  },
+  {
     "pmid": "42709729",
     "title": "Examining the anticipated uptake and acceptability of heat therapy in males: Expectations and perceptions before and after hot water immersion.",
     "authors": [
@@ -4053,50 +4305,6 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42667337/"
   },
   {
-    "pmid": "42666436",
-    "title": "Application of photobiomodulation in post-stroke dysfunctions: a literature review of recent clinical studies.",
-    "authors": [
-      "Chao Ren",
-      "Xiaohong Chi",
-      "Yuan Jiang"
-    ],
-    "journal": "Frontiers in neurology",
-    "year": "2026",
-    "doi": "10.3389/fneur.2026.1859831",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Low-Level Light Therapy",
-      "Stroke",
-      "Animals",
-      "Stroke Rehabilitation",
-      "Cognitive Dysfunction",
-      "Aphasia"
-    ],
-    "keywords": [
-      "aphasia",
-      "cognitive impairment",
-      "photobiomodulation",
-      "spasticity",
-      "stroke"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42666436/"
-  },
-  {
     "pmid": "42664123",
     "title": "Physiotherapy rehabilitation in chronic low back pain.",
     "authors": [
@@ -4200,55 +4408,6 @@
     "classifier_confidence": 0.35,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42659741/"
-  },
-  {
-    "pmid": "42659437",
-    "title": "Management of oral Pseudomonas aeruginosa infections in oncology patients using antimicrobial photodynamic therapy, photobiomodulation, and systemic antibiotics: a case series.",
-    "authors": [
-      "Marcella Ferreira Gobbi",
-      "Fernanda de Paula Eduardo",
-      "Nidia Castro Dos Santos",
-      "Giovana Ferrari Molina",
-      "Patrick Polcaro de Paiva Santos",
-      "Danielle Lima Corrêa de Carvalho",
-      "Leticia Mello Bezinelli"
-    ],
-    "journal": "Einstein (Sao Paulo, Brazil)",
-    "year": "2026",
-    "doi": "10.31744/einstein_journal/2026AO2422",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Pseudomonas Infections",
-      "Pseudomonas aeruginosa",
-      "Female",
-      "Photochemotherapy",
-      "Male",
-      "Anti-Bacterial Agents",
-      "Middle Aged",
-      "Treatment Outcome",
-      "Aged",
-      "Adult",
-      "Microbial Sensitivity Tests",
-      "Neoplasms",
-      "Low-Level Light Therapy",
-      "Combined Modality Therapy"
-    ],
-    "keywords": [],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42659437/"
   },
   {
     "pmid": "42659420",
@@ -4899,48 +5058,6 @@
     "classifier_confidence": 0.35,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42616170/"
-  },
-  {
-    "pmid": "42615775",
-    "title": "Early photobiomodulation in nipple pain and injury during breastfeeding: pilot double-blind randomized clinical trial.",
-    "authors": [
-      "Camila Carla de Paula Leite",
-      "Edilaine Giovanini Rosseto",
-      "Thaíla Corrêa Castral"
-    ],
-    "journal": "Revista gaucha de enfermagem",
-    "year": "2026",
-    "doi": "10.1590/1983-1447.2026.20250247.en",
-    "publication_types": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Pilot Projects",
-      "Breast Feeding",
-      "Nipples",
-      "Low-Level Light Therapy",
-      "Adult",
-      "Double-Blind Method",
-      "Pain",
-      "Feasibility Studies",
-      "Brazil"
-    ],
-    "keywords": [],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "b",
-    "design_label": "Randomized controlled trial",
-    "classification_source": "PubMed publication type",
-    "classifier_confidence": 1.0,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42615775/"
   },
   {
     "pmid": "42613681",
@@ -18998,49 +19115,6 @@
     "classifier_confidence": 1.0,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39013840/"
-  },
-  {
-    "pmid": "39008297",
-    "title": "Use of Massage Therapy for Pain, 2018-2023: A Systematic Review.",
-    "authors": [
-      "Selene Mak",
-      "Jennifer Allen",
-      "Meron Begashaw",
-      "Isomi Miake-Lye",
-      "Jessica Beroes-Severin",
-      "Gerardo De Vries",
-      "Emily Lawson",
-      "Paul G Shekelle"
-    ],
-    "journal": "JAMA network open",
-    "year": "2024",
-    "doi": "10.1001/jamanetworkopen.2024.22259",
-    "publication_types": [
-      "Journal Article",
-      "Systematic Review",
-      "Research Support, U.S. Gov't, Non-P.H.S."
-    ],
-    "mesh": [
-      "Humans",
-      "Massage",
-      "Pain Management",
-      "Adult",
-      "Female",
-      "Male"
-    ],
-    "keywords": [],
-    "topics": [
-      "massage-therapy"
-    ],
-    "topic_names": [
-      "Massage Therapy"
-    ],
-    "design_class": "a",
-    "design_label": "Systematic review / meta-analysis",
-    "classification_source": "PubMed publication type",
-    "classifier_confidence": 1.0,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39008297/"
   },
   {
     "pmid": "39006297",
