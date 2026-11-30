@@ -1,5 +1,484 @@
 [
   {
+    "pmid": "42926088",
+    "title": "Photobiomodulation in Parkinson's disease: From pathogenesis to intervention.",
+    "authors": [
+      "Jie Shao",
+      "Qianting Deng",
+      "Luodan Yang"
+    ],
+    "journal": "Experimental neurology",
+    "year": "2027",
+    "doi": "10.1016/j.expneurol.2026.116088",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Parkinson Disease",
+      "Low-Level Light Therapy",
+      "Animals",
+      "alpha-Synuclein",
+      "Dopaminergic Neurons"
+    ],
+    "keywords": [
+      "Alpha-Synuclein",
+      "Dopaminergic neuron",
+      "Neuroprotection",
+      "Parkinson’s disease",
+      "Photobiomodulation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42926088/"
+  },
+  {
+    "pmid": "42575240",
+    "title": "Effect of photobiomodulation on postoperative pain in endodontic surgery: A randomized controlled clinical study.",
+    "authors": [
+      "Rolf Wilhem Consolandich Cirisola",
+      "Luis Eduardo Pascuali Moya",
+      "María Victoria García Olazabal",
+      "Daniela Anat Amzallag Wagmann",
+      "Guendalina Palermo Suarez",
+      "Carolina Wince",
+      "Laura Hermida Bruno",
+      "Daniel Rodriguez Salaberry",
+      "Sandra Kalil Bussadori",
+      "Cinthya Cosme Gutierrez Duran",
+      "Kristianne Porta Santos Fernandes",
+      "Raquel Agnelli Mesquita-Ferrari"
+    ],
+    "journal": "Journal of dentistry",
+    "year": "2027",
+    "doi": "10.1016/j.jdent.2026.106971",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Postoperative Pain",
+      "Double-Blind Method",
+      "Ibuprofen",
+      "Low-Level Light Therapy",
+      "Pain Measurement",
+      "Female",
+      "Anti-Inflammatory Agents, Non-Steroidal",
+      "Male",
+      "Adult",
+      "Middle Aged",
+      "Analgesics, Non-Narcotic",
+      "Young Adult",
+      "Placebos",
+      "Treatment Outcome",
+      "Edema"
+    ],
+    "keywords": [
+      "Endodontic surgery",
+      "Inflammation",
+      "Photobiomodulation",
+      "Postoperative pain"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42575240/"
+  },
+  {
+    "pmid": "43110188",
+    "title": "Warm and cold: Thermal contrast therapy, interoceptive regulation, and relief-based reward.",
+    "authors": [
+      "Vladislav Ruchkin",
+      "Roman A Koposov"
+    ],
+    "journal": "Physiology & behavior",
+    "year": "2026",
+    "doi": "10.1016/j.physbeh.2026.115571",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [],
+    "keywords": [],
+    "topics": [
+      "contrast-therapy"
+    ],
+    "topic_names": [
+      "Contrast Therapy"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110188/"
+  },
+  {
+    "pmid": "43106256",
+    "title": "Added effect of adjunctive photobiomodulation therapy on interdental papilla reconstruction with injectable platelet-rich fibrin: A participant- and assessor-blinded randomized controlled clinical trial.",
+    "authors": [
+      "Mina Habibolahpour",
+      "Ali Azadikhah",
+      "Nasim Chiniforush",
+      "Mohammad Mohammadi"
+    ],
+    "journal": "Lasers in medical science",
+    "year": "2026",
+    "doi": "10.1007/s10103-026-05114-w",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Platelet-Rich Fibrin",
+      "Male",
+      "Low-Level Light Therapy",
+      "Dental Papilla",
+      "Adult",
+      "Middle Aged",
+      "Single-Blind Method",
+      "Treatment Outcome",
+      "Gingiva"
+    ],
+    "keywords": [
+      "Gingival black triangle",
+      "Injectable platelet-rich fibrin",
+      "Interdental papilla",
+      "Photobiomodulation therapy"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106256/"
+  },
+  {
+    "pmid": "43104410",
+    "title": "Evaluation of photobiomodulation for postoperative pain following Laser-assisted pulpotomy in permanent immature teeth with symptomatic irreversible pulpitis: a randomized controlled clinical trial.",
+    "authors": [
+      "Samar Mahmoud Mohamed Saied",
+      "Nihal Adel Leheta",
+      "Sybel Mokhtar Moussa"
+    ],
+    "journal": "BMC oral health",
+    "year": "2026",
+    "doi": "10.1186/s12903-026-10220-w",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Pulpotomy",
+      "Child",
+      "Postoperative Pain",
+      "Adolescent",
+      "Female",
+      "Male",
+      "Drug Combinations",
+      "Calcium Compounds",
+      "Pain Measurement",
+      "Silicates",
+      "Low-Level Light Therapy",
+      "Pulpitis",
+      "Oxides",
+      "Aluminum Compounds",
+      "Lasers, Semiconductor",
+      "Molar",
+      "Glass Ionomer Cements"
+    ],
+    "keywords": [
+      "Immature teeth",
+      "Low level laser",
+      "Photobiomodulation",
+      "Postoperative pain",
+      "Pulpotomy"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43104410/"
+  },
+  {
+    "pmid": "43100180",
+    "title": "Surveillance and whole genome sequencing identify a Dermatophilus congolensis outbreak with transmission among men who have sex with men in Germany, 2025 to 2026.",
+    "authors": [
+      "Amrei Krings",
+      "Regina Selb",
+      "Kathleen Klaper",
+      "Claudia Ruscher",
+      "Julia Bitzegeio",
+      "Henning Kolarikal",
+      "Anna Lena Eichhorn",
+      "Rafael Francisco Rios Chavarria",
+      "Ronja Boberg",
+      "Susanne Melchers",
+      "Gal Goldstein",
+      "Michael Rittweger"
+    ],
+    "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
+    "year": "2026",
+    "doi": "10.2807/1560-7917.ES.2026.31.47.2600672",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Humans",
+      "Male",
+      "Disease Outbreaks",
+      "Whole Genome Sequencing",
+      "Germany",
+      "Homosexuality, Male",
+      "Adult",
+      "Phylogeny",
+      "Actinomycetales Infections",
+      "Middle Aged",
+      "Animals",
+      "Population Surveillance",
+      "Young Adult"
+    ],
+    "keywords": [
+      "Dermatophilus congolensis",
+      "Europe",
+      "Germany",
+      "MSM",
+      "Outbreak",
+      "human-to-human transmission",
+      "sauna",
+      "sex-on-premises"
+    ],
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43100180/"
+  },
+  {
+    "pmid": "43099246",
+    "title": "Personalized photobiomodulation for TMD-related pain: an evidence mapping review of individual determinants of dosimetry.",
+    "authors": [
+      "Larissa Gregório Candido-do-Prado",
+      "Victor Hugo Alves Ribeiro-Silva",
+      "Melissa Oliveira Melchior",
+      "Jardel Francisco Mazzi-Chaves",
+      "Laís Valencise Magri"
+    ],
+    "journal": "Lasers in medical science",
+    "year": "2026",
+    "doi": "10.1007/s10103-026-05113-x",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Low-Level Light Therapy",
+      "Temporomandibular Joint Disorders",
+      "Randomized Controlled Trials as Topic",
+      "Precision Medicine",
+      "Pain Management"
+    ],
+    "keywords": [
+      "Dosimetry",
+      "Low-level laser therapy",
+      "Pain management",
+      "Patient-level determinants",
+      "Photobiomodulation",
+      "Temporomandibular disorders"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "a",
+    "design_label": "Systematic review / meta-analysis",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43099246/"
+  },
+  {
+    "pmid": "43099231",
+    "title": "photobiomodulation enhances schwann cell repair and modulates substance P: a dentin hypersensitivity perspective Schwann cells and desensitizing treatments.",
+    "authors": [
+      "Iara de Oliveira Nogueira",
+      "Lucca Sicilia",
+      "Luiza de Almeida Queiroz Ferreira",
+      "Victor Gomes Corteletti",
+      "Adriely Cristina Costa Pinto",
+      "Talyta Couto Freitas",
+      "Marcus Vinicius Lucas Ferreira",
+      "Lívia Fávaro Zeola",
+      "Rodrigo Richard da Silveira",
+      "Ivana Márcia Alves Diniz"
+    ],
+    "journal": "Clinical oral investigations",
+    "year": "2026",
+    "doi": "10.1007/s00784-026-07308-6",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Schwann Cells",
+      "Substance P",
+      "Low-Level Light Therapy",
+      "Animals",
+      "Dentin Sensitivity",
+      "Cell Proliferation",
+      "Cell Movement",
+      "Dentin Desensitizing Agents",
+      "Humans"
+    ],
+    "keywords": [
+      "Dentin sensitivity",
+      "Laser therapy",
+      "Photobiomodulation",
+      "Resin varnish",
+      "Schwann cells"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43099231/"
+  },
+  {
+    "pmid": "43097705",
+    "title": "Initial Findings on the Physiological Effects of Flotation Restricted Environmental Stimulation Therapy on Muscle Oxygenation and Heart Rate Variability in University-Aged Concussed and Healthy Athletes.",
+    "authors": [
+      "Mary Roberts",
+      "Andreas Bergdahl",
+      "Alain-Steve Comtois"
+    ],
+    "journal": "Perceptual and motor skills",
+    "year": "2026",
+    "doi": "10.1177/00315125261510320",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [],
+    "keywords": [
+      "athlete recovery",
+      "autonomic nervous system",
+      "mild traumatic brain injury",
+      "near-infrared spectroscopy",
+      "relaxation response"
+    ],
+    "topics": [
+      "floatation-therapy"
+    ],
+    "topic_names": [
+      "Floatation Therapy"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43097705/"
+  },
+  {
+    "pmid": "43097094",
+    "title": "Photobiomodulation-Enhanced Neural Differentiation of Mesenchymal Stem Cells and Its Implications for Neuroregenerative Therapy.",
+    "authors": [
+      "Sajad Seyyedin",
+      "Mahdieh Rezaei",
+      "Heidi Abrahamse"
+    ],
+    "journal": "Stem cell reviews and reports",
+    "year": "2026",
+    "doi": "10.1007/s12015-026-11244-z",
+    "publication_types": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Mesenchymal Stem Cells",
+      "Cell Differentiation",
+      "Low-Level Light Therapy",
+      "Nerve Regeneration",
+      "Animals",
+      "Neurons",
+      "Neurogenesis",
+      "Mesenchymal Stem Cell Transplantation"
+    ],
+    "keywords": [
+      "Mesenchymal stem cells",
+      "Neural differentiation",
+      "Neuroregeneration",
+      "Optogenetics",
+      "Photobiomodulation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43097094/"
+  },
+  {
     "pmid": "43096111",
     "title": "Violet Light-Induced Changes in Voice Vitality Indices and Their Associations With Sleep Improvement in Patients With Depression.",
     "authors": [
@@ -4410,48 +4889,6 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42659741/"
   },
   {
-    "pmid": "42659420",
-    "title": "Photobiomodulation in the management of oral lesions: a targeted, evidence-based approach.",
-    "authors": [
-      "Valesca Sander Koth",
-      "Amanda de Farias Gabriel",
-      "Iohanna Deckmann",
-      "Rogerio Moraes Castilho",
-      "Felipe Nor",
-      "Marcelo Lazzaron Lamers",
-      "José Antonio Poli de Figueiredo",
-      "Manoela Domingues Martins"
-    ],
-    "journal": "Brazilian oral research",
-    "year": "2026",
-    "doi": "10.1590/1807-3107bor-2026.vol40suppl1059",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Low-Level Light Therapy",
-      "Mouth Diseases",
-      "Treatment Outcome",
-      "Evidence-Based Dentistry",
-      "Stomatitis"
-    ],
-    "keywords": [],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "b",
-    "design_label": "Randomized controlled trial",
-    "classification_source": "Title/abstract methods heuristic",
-    "classifier_confidence": 0.82,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42659420/"
-  },
-  {
     "pmid": "42657182",
     "title": "Aquahenosis: a non-pharmacological altered state of consciousness induced by floatation-REST in individuals with anxiety and depression.",
     "authors": [
@@ -4491,53 +4928,6 @@
     "classifier_confidence": 0.82,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42657182/"
-  },
-  {
-    "pmid": "42656099",
-    "title": "[A simulation study of photothermal effects in transcranial photobiomodulation].",
-    "authors": [
-      "Xintong Liu",
-      "Jie Xia",
-      "Jiadong Pan",
-      "Shipeng Chen",
-      "Shaomin Zhang",
-      "Minmin Wang",
-      "Shurong Dong"
-    ],
-    "journal": "Sheng wu yi xue gong cheng xue za zhi = Journal of biomedical engineering = Shengwu yixue gongchengxue zazhi",
-    "year": "2026",
-    "doi": "10.7507/1001-5515.202512019",
-    "publication_types": [
-      "English Abstract",
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Low-Level Light Therapy",
-      "Computer Simulation",
-      "Finite Element Analysis",
-      "Brain",
-      "Infrared Rays",
-      "Head"
-    ],
-    "keywords": [
-      "Finite element method",
-      "Neuromodulation",
-      "Simulation model",
-      "Transcranial photobiomodulation"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42656099/"
   },
   {
     "pmid": "42632148",
@@ -4590,66 +4980,6 @@
     "classifier_confidence": 1.0,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42632148/"
-  },
-  {
-    "pmid": "42631884",
-    "title": "Photobiomodulation therapy and postoperative recovery after abdominoplasty: a non-randomized pilot study.",
-    "authors": [
-      "Carmen Lucia Kretiska Araujo",
-      "Graziele Silveira Fardin",
-      "Ana Paula Bernardi",
-      "Joane Severo Ribeiro",
-      "Ricardo Vitiello Schramm",
-      "Isadora Frois Ourique",
-      "Maria Luiza Santos",
-      "Betina Vescovi",
-      "Tássio Fernando Crusius",
-      "Flávia Marafon",
-      "Denis Valente",
-      "Níveo Steffen"
-    ],
-    "journal": "Lasers in medical science",
-    "year": "2026",
-    "doi": "10.1007/s10103-026-05007-y",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Pilot Projects",
-      "Low-Level Light Therapy",
-      "Abdominoplasty",
-      "Oxidative Stress",
-      "Middle Aged",
-      "Adult",
-      "Tumor Necrosis Factor-alpha",
-      "Wound Healing",
-      "Postoperative Period",
-      "Interleukin-10",
-      "Saliva",
-      "Postoperative Pain"
-    ],
-    "keywords": [
-      "Abdominoplasty",
-      "Cytokines",
-      "Low-level laser therapy (LLLT)",
-      "Oxidative stress",
-      "Photobiomodulation therapy",
-      "Postoperative pain"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "b",
-    "design_label": "Randomized controlled trial",
-    "classification_source": "Title/abstract methods heuristic",
-    "classifier_confidence": 0.82,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42631884/"
   },
   {
     "pmid": "42629561",
@@ -4709,61 +5039,6 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42629561/"
   },
   {
-    "pmid": "42629521",
-    "title": "Photobiomodulation to minimize talquetamab-associated dysgeusia and xerostomia in multiple myeloma: a brief report of four cases.",
-    "authors": [
-      "Mariana Henriques Ferreira",
-      "Fernanda de Paula Eduardo",
-      "Luiza Deitos Menti",
-      "Isabela Vieira Nasser de Morais",
-      "Nelson Hamerschlak",
-      "Mariana Nassif Kerbauy",
-      "Gabriela Rocco de Sá",
-      "Letícia Mello Bezinelli"
-    ],
-    "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
-    "year": "2026",
-    "doi": "10.1007/s00520-026-11133-8",
-    "publication_types": [
-      "Journal Article",
-      "Case Reports"
-    ],
-    "mesh": [
-      "Aged",
-      "Female",
-      "Humans",
-      "Middle Aged",
-      "Antineoplastic Agents",
-      "Dysgeusia",
-      "Feasibility Studies",
-      "Low-Level Light Therapy",
-      "Multiple Myeloma",
-      "Xerostomia",
-      "Aged, 80 and over",
-      "Antibodies, Bispecific"
-    ],
-    "keywords": [
-      "Dysgeusia",
-      "Multiple myeloma",
-      "Photobiomodulation",
-      "Supportive care",
-      "Talquetamab",
-      "Xerostomia"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42629521/"
-  },
-  {
     "pmid": "42624231",
     "title": "Comparison of effects between daily repeated low-level red light therapy and 0.01% low-dose atropine for myopia prevention: A propensity score matching study.",
     "authors": [
@@ -4815,48 +5090,6 @@
     "classifier_confidence": 0.96,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42624231/"
-  },
-  {
-    "pmid": "42622691",
-    "title": "Photobiomodulation for autonomic rebalancing in myocardial infarction prevention.",
-    "authors": [
-      "Mojan Imani"
-    ],
-    "journal": "Lasers in medical science",
-    "year": "2026",
-    "doi": "10.1007/s10103-026-05003-2",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Low-Level Light Therapy",
-      "Myocardial Infarction",
-      "Autonomic Nervous System",
-      "Animals",
-      "Heart Rate"
-    ],
-    "keywords": [
-      "ANS",
-      "Autonomic dysfunction",
-      "Heart rate variability",
-      "Laser acupuncture",
-      "Myocardial infarction",
-      "Photobiomodulation"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42622691/"
   },
   {
     "pmid": "42619237",
@@ -5013,51 +5246,6 @@
     "classifier_confidence": 0.35,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42617719/"
-  },
-  {
-    "pmid": "42616170",
-    "title": "Photobiomodulation for salivary gland dysfunction: aligning clinical expectations with etiology-dependent treatment responsiveness.",
-    "authors": [
-      "Caio Camargo Calarga",
-      "Caio Bruno Tolentino de Brito",
-      "Cláudia Carrara Cotomácio",
-      "Alyne Simões"
-    ],
-    "journal": "Lasers in medical science",
-    "year": "2026",
-    "doi": "10.1007/s10103-026-04991-5",
-    "publication_types": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Low-Level Light Therapy",
-      "Xerostomia",
-      "Salivary Glands",
-      "Sjogren's Syndrome",
-      "Salivary Gland Diseases"
-    ],
-    "keywords": [
-      "Chemotherapy",
-      "Hyposalivation",
-      "Photobiomodulation",
-      "Radiotherapy",
-      "Sjögren",
-      "Xerostomia"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42616170/"
   },
   {
     "pmid": "42613681",
@@ -5717,6 +5905,60 @@
     "classifier_confidence": 0.88,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42497681/"
+  },
+  {
+    "pmid": "42479061",
+    "title": "Mental Well-Being and Regular Sauna Bathing: A Phenomenological Study of Psychological Experiences and Perceived Impact.",
+    "authors": [
+      "Nina Magatova",
+      "David Francis Hunt",
+      "Jennifer Lay"
+    ],
+    "journal": "Qualitative health research",
+    "year": "2026",
+    "doi": "10.1177/10497323261462404",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Humans",
+      "Steam Bath",
+      "Female",
+      "Male",
+      "Adult",
+      "Psychological Well-Being",
+      "Middle Aged",
+      "Young Adult",
+      "Interviews as Topic",
+      "Mental Health",
+      "Qualitative Research",
+      "Finland",
+      "Emotions"
+    ],
+    "keywords": [
+      "emotional regulation",
+      "interpretative phenomenological analysis",
+      "loneliness",
+      "mental health",
+      "nature connectedness",
+      "resilience",
+      "sauna bathing",
+      "self-care",
+      "social connection",
+      "well-being"
+    ],
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42479061/"
   },
   {
     "pmid": "42473844",
@@ -19459,62 +19701,6 @@
     "classifier_confidence": 0.88,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38933969/"
-  },
-  {
-    "pmid": "38922167",
-    "title": "Hot-Water Immersion (HWI) or Ice-Pack Treatment (IPT) as First Aid for Human Envenomation by Marine Animals? Review of Literature.",
-    "authors": [
-      "Łukasz Niżnik",
-      "Karolina Jabłońska",
-      "Michał Orczyk",
-      "Martyna Orzechowska",
-      "Judyta Jasińska",
-      "Barbara Smoliniec",
-      "Agnieszka Hućko",
-      "Piotr Kosowicz",
-      "Anna Klocek",
-      "Paweł Słoma",
-      "Aleksandra Roztoczyńska",
-      "Joanna Toporowska-Kaźmierak"
-    ],
-    "journal": "Toxins",
-    "year": "2024",
-    "doi": "10.3390/toxins16060273",
-    "publication_types": [
-      "Journal Article",
-      "Review",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "mesh": [
-      "Animals",
-      "Humans",
-      "First Aid",
-      "Bites and Stings",
-      "Aquatic Organisms",
-      "Hot Temperature",
-      "Immersion",
-      "Cryotherapy",
-      "Water"
-    ],
-    "keywords": [
-      "cold water",
-      "first aid",
-      "hot-water immersion",
-      "ice packs",
-      "marine envenomation"
-    ],
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38922167/"
   },
   {
     "pmid": "38905700",
