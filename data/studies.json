@@ -1,5 +1,60 @@
 [
   {
+    "pmid": "42956654",
+    "title": "Cerebral blood flow in remitted bipolar disorder after transcranial infrared laser stimulation measured by arterial spin labeling MRI.",
+    "authors": [
+      "Acacia Nawrocik-Madrid",
+      "Jennifer Siegel-Ramsay",
+      "Amy Bichlmeier",
+      "Wade Weber",
+      "Lucy Chibib",
+      "Douglas W Barrett",
+      "Francisco Gonzalez-Lima",
+      "Jorge R C Almeida"
+    ],
+    "journal": "Psychiatry research",
+    "year": "2027",
+    "doi": "10.1016/j.psychres.2026.117552",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Male",
+      "Cerebrovascular Circulation",
+      "Adult",
+      "Magnetic Resonance Imaging",
+      "Spin Labels",
+      "Bipolar Disorder",
+      "Prefrontal Cortex",
+      "Middle Aged",
+      "Infrared Rays",
+      "Low-Level Light Therapy",
+      "Perfusion Magnetic Resonance Imaging"
+    ],
+    "keywords": [
+      "Bipolar disorder",
+      "Brain oxygenation",
+      "Cerebral blood flow",
+      "Photobiomodulation",
+      "Prefrontal cortex stimulation",
+      "Transcranial infrared laser stimulation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "e",
+    "design_label": "Other research",
+    "classification_source": "Insufficient design metadata",
+    "classifier_confidence": 0.35,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42956654/"
+  },
+  {
     "pmid": "42926088",
     "title": "Photobiomodulation in Parkinson's disease: From pathogenesis to intervention.",
     "authors": [
@@ -105,8 +160,63 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42575240/"
   },
   {
+    "pmid": "43113608",
+    "title": "Testing the Acute Effects of Transcranial Photobiomodulation (tPBM) on Error and Conflict Monitoring: A Randomized Controlled Study.",
+    "authors": [
+      "Anna Wheeler",
+      "Thomas W Baldwin",
+      "Eliza Young",
+      "Miriam Brown",
+      "Michael J Larson"
+    ],
+    "journal": "Psychophysiology",
+    "year": "2026",
+    "doi": "10.1111/psyp.70473",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Male",
+      "Evoked Potentials",
+      "Adult",
+      "Inhibition, Psychological",
+      "Electroencephalography",
+      "Young Adult",
+      "Executive Function",
+      "Conflict, Psychological",
+      "Reaction Time",
+      "Low-Level Light Therapy",
+      "Psychomotor Performance",
+      "Cognitive Enhancement"
+    ],
+    "keywords": [
+      "conflict monitoring",
+      "electroencephalography (EEG)",
+      "error monitoring",
+      "event‐related potentials (ERPs)",
+      "inhibition",
+      "tPBM",
+      "transcranial photobiomodulation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43113608/"
+  },
+  {
     "pmid": "43110188",
-    "title": "Warm and cold: Thermal contrast therapy, interoceptive regulation, and relief-based reward.",
+    "title": "Warm and cold: thermal contrast therapy, interoceptive regulation, and relief-based reward.",
     "authors": [
       "Vladislav Ruchkin",
       "Roman A Koposov"
@@ -119,7 +229,14 @@
       "Review"
     ],
     "mesh": [],
-    "keywords": [],
+    "keywords": [
+      "Cold-water immersion",
+      "Interoception",
+      "Relief-based reward",
+      "Sauna bathing",
+      "Thermal contrast therapy",
+      "Thermoregulation"
+    ],
     "topics": [
       "contrast-therapy"
     ],
@@ -147,21 +264,20 @@
     "doi": "10.1007/s10103-026-05114-w",
     "publication_types": [
       "Journal Article",
-      "Randomized Controlled Trial",
-      "Review"
+      "Randomized Controlled Trial"
     ],
     "mesh": [
-      "Humans",
-      "Female",
-      "Platelet-Rich Fibrin",
-      "Male",
-      "Low-Level Light Therapy",
-      "Dental Papilla",
       "Adult",
+      "Female",
+      "Humans",
+      "Male",
       "Middle Aged",
+      "Dental Papilla",
+      "Gingiva",
+      "Low-Level Light Therapy",
+      "Platelet-Rich Fibrin",
       "Single-Blind Method",
-      "Treatment Outcome",
-      "Gingiva"
+      "Treatment Outcome"
     ],
     "keywords": [
       "Gingival black triangle",
@@ -261,19 +377,23 @@
       "Journal Article"
     ],
     "mesh": [
+      "Germany",
+      "Sexual and Gender Minorities",
+      "Whole Genome Sequencing",
+      "Dermatophilus",
+      "Gram-Positive Bacterial Infections",
+      "Disease Outbreaks",
+      "Population Surveillance",
+      "Phylogeny",
+      "Polymorphism, Single Nucleotide",
+      "Steam Bath",
       "Humans",
       "Male",
-      "Disease Outbreaks",
-      "Whole Genome Sequencing",
-      "Germany",
-      "Homosexuality, Male",
+      "Young Adult",
       "Adult",
-      "Phylogeny",
-      "Actinomycetales Infections",
       "Middle Aged",
       "Animals",
-      "Population Surveillance",
-      "Young Adult"
+      "Sexually Transmitted Diseases, Bacterial"
     ],
     "keywords": [
       "Dermatophilus congolensis",
@@ -1464,6 +1584,62 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42993140/"
   },
   {
+    "pmid": "42988646",
+    "title": "Effect of low-level laser therapy versus sham laser in reduction of orthodontically induced inflammatory root resorption in the adolescent patients undergoing fixed orthodontic treatment: A randomized controlled trial.",
+    "authors": [
+      "Gitesh Anil Mestry",
+      "Navleen Kaur Bhatia",
+      "Prabhat Kumar Chaudhari",
+      "Ritu Duggal",
+      "Kunaal Dhingra",
+      "Vilas D Samrit",
+      "Rajiv Balachandran",
+      "Shivam Pandey"
+    ],
+    "journal": "Journal of the World federation of orthodontists",
+    "year": "2026",
+    "doi": "10.1016/j.ejwf.2026.08.003",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Root Resorption",
+      "Low-Level Light Therapy",
+      "Adolescent",
+      "Double-Blind Method",
+      "Female",
+      "Male",
+      "Pain Measurement",
+      "Young Adult",
+      "Orthodontic Appliances, Fixed",
+      "Tooth Movement Techniques",
+      "Lasers, Semiconductor",
+      "Pain Perception"
+    ],
+    "keywords": [
+      "Fixed orthodontic treatment",
+      "Low-level laser therapy",
+      "Orthodontic pain",
+      "Orthodontically induced inflammatory root resorption",
+      "Photobiomodulation"
+    ],
+    "topics": [
+      "photobiomodulation"
+    ],
+    "topic_names": [
+      "Photobiomodulation / Red Light"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42988646/"
+  },
+  {
     "pmid": "42986489",
     "title": "Photobiomodulation for radiotherapy-induced dysgeusia in head and neck cancer patients: a pilot randomized clinical trial.",
     "authors": [
@@ -2055,6 +2231,60 @@
     "classifier_confidence": 0.88,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42944934/"
+  },
+  {
+    "pmid": "42929056",
+    "title": "A 45 min bout of hot-water immersion induces transient plasma volume contraction without a detectable increase in circulating erythropoietin.",
+    "authors": [
+      "Owain Zerilli",
+      "Joseph A Killick",
+      "Andrew J M Douglas",
+      "Dan Nash",
+      "Michael G Hughes",
+      "Mike Stembridge",
+      "Elliott J Jenkins"
+    ],
+    "journal": "Experimental physiology",
+    "year": "2026",
+    "doi": "10.1113/EP094285",
+    "publication_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Erythropoietin",
+      "Female",
+      "Plasma Volume",
+      "Hot Temperature",
+      "Male",
+      "Adult",
+      "Immersion",
+      "Cross-Over Studies",
+      "Hemoglobins",
+      "Young Adult",
+      "Adaptation, Physiological",
+      "Acclimatization",
+      "Hematocrit",
+      "Water"
+    ],
+    "keywords": [
+      "Erythropoietin",
+      "heat stress",
+      "hot‐water immersion"
+    ],
+    "topics": [
+      "sauna-heat-therapy"
+    ],
+    "topic_names": [
+      "Sauna & Heat Therapy"
+    ],
+    "design_class": "b",
+    "design_label": "Randomized controlled trial",
+    "classification_source": "PubMed publication type",
+    "classifier_confidence": 1.0,
+    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42929056/"
   },
   {
     "pmid": "42921882",
@@ -3975,55 +4205,6 @@
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42741893/"
   },
   {
-    "pmid": "42740150",
-    "title": "Spectral and Directed Connectivity EEG Markers for Classifying Alzheimer's Disease, Frontotemporal Dementia, and Healthy Controls with Exploratory Photobiomodulation Case-Study Projection.",
-    "authors": [
-      "Zoran Šverko",
-      "Saša Vlahinić",
-      "Miroslav Vrankić",
-      "Nino Stojković"
-    ],
-    "journal": "Sensors (Basel, Switzerland)",
-    "year": "2026",
-    "doi": "10.3390/s26175530",
-    "publication_types": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Alzheimer Disease",
-      "Electroencephalography",
-      "Frontotemporal Dementia",
-      "Female",
-      "Male",
-      "Aged",
-      "Case-Control Studies",
-      "Middle Aged"
-    ],
-    "keywords": [
-      "Alzheimer’s disease",
-      "Granger causality",
-      "directed functional connectivity",
-      "electroencephalography",
-      "frontotemporal dementia",
-      "photobiomodulation",
-      "spectral analysis",
-      "theta-to-alpha ratio"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42740150/"
-  },
-  {
     "pmid": "42734675",
     "title": "Laser auriculotherapy for the treatment of pain: a scoping review.",
     "authors": [
@@ -4679,109 +4860,6 @@
     "classifier_confidence": 0.88,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42667694/"
-  },
-  {
-    "pmid": "42667448",
-    "title": "Home-based low-level light therapy using a commercial LED mask for dry eye disease.",
-    "authors": [
-      "Luca Scuderi",
-      "Serena Fragiotta",
-      "Chiara Ciancimino",
-      "Gianluca Scuderi"
-    ],
-    "journal": "International ophthalmology",
-    "year": "2026",
-    "doi": "10.1007/s10792-026-04219-z",
-    "publication_types": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Dry Eye Syndromes",
-      "Retrospective Studies",
-      "Tears",
-      "Middle Aged",
-      "Low-Level Light Therapy",
-      "Osmolar Concentration",
-      "Treatment Outcome",
-      "Follow-Up Studies",
-      "Aged"
-    ],
-    "keywords": [
-      "Breakup time (TBUT)",
-      "Dry eye syndrome",
-      "Low-level light therapy (LLLT)",
-      "Schirmer’s test",
-      "Tear osmolarity"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "d",
-    "design_label": "Observational research",
-    "classification_source": "PubMed publication type",
-    "classifier_confidence": 0.96,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42667448/"
-  },
-  {
-    "pmid": "42667337",
-    "title": "Effects of 660 nm & 808 nm photo-biomodulation on S100A8/A9 in symptomatic pulpitis: a randomized controlled trial.",
-    "authors": [
-      "Meifang Zhu",
-      "Eliza Ranjit",
-      "Carlos Marcelo Silva Figueredo",
-      "Laurence James Walsh",
-      "Roy George"
-    ],
-    "journal": "Lasers in medical science",
-    "year": "2026",
-    "doi": "10.1007/s10103-026-05006-z",
-    "publication_types": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Humans",
-      "Calgranulin A",
-      "Calgranulin B",
-      "Female",
-      "Low-Level Light Therapy",
-      "Male",
-      "Pulpitis",
-      "Adult",
-      "Red Light",
-      "Biomarkers",
-      "Gingival Crevicular Fluid",
-      "Young Adult",
-      "Middle Aged",
-      "Dental Pulp"
-    ],
-    "keywords": [
-      "Biomarkers",
-      "Dental Pulp",
-      "Lasers",
-      "Low Level Light Therapy",
-      "Photo-Biomodulation",
-      "S100 A8/A9"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "b",
-    "design_label": "Randomized controlled trial",
-    "classification_source": "PubMed publication type",
-    "classifier_confidence": 1.0,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42667337/"
   },
   {
     "pmid": "42664123",
@@ -11683,52 +11761,6 @@
     "classifier_confidence": 0.35,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39828936/"
-  },
-  {
-    "pmid": "39033377",
-    "title": "Effect of Using Photobiomodulation (660 Nanometers) for the Treatment of Diabetic Ulcers: Protocol for a Randomized Controlled Trial.",
-    "authors": [
-      "Mariana Bezerra Miranda",
-      "Rebeca Barbosa da Rocha",
-      "Rayana Fontenele Alves",
-      "Vinicius Saura Cardoso"
-    ],
-    "journal": "The international journal of lower extremity wounds",
-    "year": "2026",
-    "doi": "10.1177/15347346241266732",
-    "publication_types": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Humans",
-      "Diabetic Foot",
-      "Low-Level Light Therapy",
-      "Wound Healing",
-      "Double-Blind Method",
-      "Treatment Outcome",
-      "Female",
-      "Male",
-      "Red Light",
-      "Middle Aged"
-    ],
-    "keywords": [
-      "diabetic foot ulcers",
-      "helium–neon laser 660",
-      "photobiomodulation"
-    ],
-    "topics": [
-      "photobiomodulation"
-    ],
-    "topic_names": [
-      "Photobiomodulation / Red Light"
-    ],
-    "design_class": "b",
-    "design_label": "Randomized controlled trial",
-    "classification_source": "PubMed publication type",
-    "classifier_confidence": 1.0,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39033377/"
   },
   {
     "pmid": "41620858",
@@ -20046,51 +20078,6 @@
     "classifier_confidence": 1.0,
     "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
     "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38734047/"
-  },
-  {
-    "pmid": "38718442",
-    "title": "Frequent sauna bathing and psychosis: Interrelationship with cardiorespiratory fitness.",
-    "authors": [
-      "Setor K Kunutsor",
-      "Jussi Kauhanen",
-      "Jari A Laukkanen"
-    ],
-    "journal": "Journal of psychiatric research",
-    "year": "2024",
-    "doi": "10.1016/j.jpsychires.2024.04.044",
-    "publication_types": [
-      "Journal Article",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "mesh": [
-      "Humans",
-      "Psychotic Disorders",
-      "Male",
-      "Steam Bath",
-      "Cardiorespiratory Fitness",
-      "Adult",
-      "Middle Aged",
-      "Prospective Studies",
-      "Follow-Up Studies"
-    ],
-    "keywords": [
-      "Cardiorespiratory fitness",
-      "Cohort study",
-      "Psychosis",
-      "Sauna"
-    ],
-    "topics": [
-      "sauna-heat-therapy"
-    ],
-    "topic_names": [
-      "Sauna & Heat Therapy"
-    ],
-    "design_class": "e",
-    "design_label": "Other research",
-    "classification_source": "Insufficient design metadata",
-    "classifier_confidence": 0.35,
-    "match_reason": "Intervention term identified in title, keyword or MeSH metadata.",
-    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38718442/"
   },
   {
     "pmid": "38663342",

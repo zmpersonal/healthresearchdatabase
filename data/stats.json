@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T20:18:34.047411+00:00",
-  "updated_label": "Nov 30, 2026",
-  "total_studies": 583,
-  "total_trials": 225,
+  "generated_at": "2026-12-04T06:46:32.930518+00:00",
+  "updated_label": "Dec 4, 2026",
+  "total_studies": 582,
+  "total_trials": 216,
   "total_topics": 9,
-  "active_trials": 62,
+  "active_trials": 64,
   "topics": {
     "sauna-heat-therapy": {
       "studies": 88,
-      "trials": 51,
+      "trials": 49,
       "designs": {
-        "e": 53,
-        "b": 23,
+        "e": 52,
+        "b": 24,
         "d": 8,
         "a": 2,
         "c": 2
@@ -30,7 +30,7 @@
     },
     "cold-water-immersion": {
       "studies": 72,
-      "trials": 41,
+      "trials": 40,
       "designs": {
         "b": 20,
         "e": 35,
@@ -50,14 +50,14 @@
       }
     },
     "photobiomodulation": {
-      "studies": 119,
-      "trials": 55,
+      "studies": 118,
+      "trials": 59,
       "designs": {
         "e": 44,
         "b": 41,
         "a": 21,
         "c": 7,
-        "d": 6
+        "d": 5
       }
     },
     "floatation-therapy": {
@@ -73,7 +73,7 @@
     },
     "massage-therapy": {
       "studies": 95,
-      "trials": 50,
+      "trials": 40,
       "designs": {
         "e": 22,
         "a": 22,
